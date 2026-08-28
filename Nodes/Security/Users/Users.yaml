@@ -1,0 +1,181 @@
+Name: Users
+Id: g=8cdfe95c558e909385d4fe7ddc9a2655
+Type: UsersCategoryFolder
+Children:
+- Name: User1
+  Id: g=4e9b405f7ce4aa61d95b8218bc8cab2b
+  Type: UserType
+  Children:
+  - Name: Email
+    Id: g=5cd9657c4bb587fc247fc1a8e7bd1527
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "0"
+    Children:
+    - Name: DynamicLink
+      Id: g=9ab76c715a8cc7c3bb796e757e2c112d
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../Model/Generales_modelo/MAIL"
+      Children:
+      - Name: Mode
+        Id: g=f80fa7fbc0c9759c30dd65a3fc8048fa
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: Language
+    Id: g=fc6ea5626ca82e7739ee0d6f62c68461
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+    Value: "es-ES"
+  - Name: LocaleId
+    Id: g=e4278658d0c4a6989ad742b55cc8550c
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+    Value: "es-ES"
+  - Name: MeasurementSystem
+    Id: g=d52e73255e95e1b22e7972f2192d2e37
+    Type: BaseVariableType
+    DataType: MeasurementSystem
+    ReferenceType: HasProperty
+    Value: 1
+- Name: OPERARIO
+  Id: g=62f518fe3ab43b4127edba8f821c030a
+  Type: UserType
+  Children:
+  - Name: Password
+    Id: g=e80717621f71d0a6ac336e3d608ef8fc
+    Type: Password
+    DataType: Password
+    ReferenceType: HasProperty
+    AccessLevel: Read
+    Children:
+    - Name: Hash
+      Id: g=73338b5ef3ede074acf10fe3e6cd401a
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      Value: 
+       {
+        "TypeId": {
+         "Id": 252,
+         "Namespace": 1
+        },
+        "Body": {
+         "Hash": [180,27,230,201,81,0,112,93,215,216,242,28,175,115,166,97,185,70,150,67,4,178,69,233,237,69,211,152,21,17,208,125],
+         "Salt": [48,190,34,116,230,47,86,145,25,82,238,233,225,204,170,151,81,43,143,130,177,187,247,165,83,189,219,189,19,87,99,181]
+        }
+       }
+    - Name: ChangeTimestamp
+      Id: g=12925e25123b25ec84f7a949ca24d4b5
+      Type: PropertyType
+      DataType: UtcTime
+      AccessLevel: Read
+      Value: "2025-03-04T05:00:10.0455723"
+    - Name: History
+      Id: g=395d16b6928fabf67590150d2617c81a
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":252,"Namespace":1},"Body":{"Hash":[180,27,230,201,81,0,112,93,215,216,242,28,175,115,166,97,185,70,150,67,4,178,69,233,237,69,211,152,21,17,208,125],"Salt":[48,190,34,116,230,47,86,145,25,82,238,233,225,204,170,151,81,43,143,130,177,187,247,165,83,189,219,189,19,87,99,181]}}]
+  - Class: Reference
+    Type: HasGroup
+    Target: g=11aad1af1b9784bcaaeef22bf59d8ee3
+- Name: SUPERVISOR
+  Id: g=934ffc4a1bacca7760efb54b0d128d81
+  Type: UserType
+  Children:
+  - Name: Password
+    Id: g=62bba8fb60f1583f39927422939005d8
+    Type: Password
+    DataType: Password
+    ReferenceType: HasProperty
+    AccessLevel: Read
+    Children:
+    - Name: Hash
+      Id: g=3251dac0b95263c9d6af7c12d6aa7049
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      Value: 
+       {
+        "TypeId": {
+         "Id": 252,
+         "Namespace": 1
+        },
+        "Body": {
+         "Hash": [162,231,93,94,233,139,158,236,121,101,195,26,87,195,194,205,107,244,141,162,254,170,215,229,183,173,21,180,152,116,159,205],
+         "Salt": [162,202,212,235,119,52,183,41,73,25,15,60,186,201,248,17,186,193,30,213,156,254,72,236,5,254,130,71,190,81,163,189]
+        }
+       }
+    - Name: ChangeTimestamp
+      Id: g=3e518c528ddcd718f65a91d59d0ae41f
+      Type: PropertyType
+      DataType: UtcTime
+      AccessLevel: Read
+      Value: "2025-03-04T04:54:04.5263732"
+    - Name: History
+      Id: g=1f743caa31c52d043f7f876ac2e33420
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":252,"Namespace":1},"Body":{"Hash":[162,231,93,94,233,139,158,236,121,101,195,26,87,195,194,205,107,244,141,162,254,170,215,229,183,173,21,180,152,116,159,205],"Salt":[162,202,212,235,119,52,183,41,73,25,15,60,186,201,248,17,186,193,30,213,156,254,72,236,5,254,130,71,190,81,163,189]}}]
+  - Class: Reference
+    Type: HasGroup
+    Target: g=993aba8502e150ef67b7236edff436bf
+  - Class: Reference
+    Type: HasGroup
+    Target: g=11aad1af1b9784bcaaeef22bf59d8ee3
+- Name: VR
+  Id: g=e4851c7704530c857254ad557facb76b
+  Type: UserType
+  Children:
+  - Name: Password
+    Id: g=d3af92f195a52346f9a06507b4d23c32
+    Type: Password
+    DataType: Password
+    ReferenceType: HasProperty
+    AccessLevel: Read
+    Children:
+    - Name: Hash
+      Id: g=13c9c367500582585e737d5adc010838
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      Value: 
+       {
+        "TypeId": {
+         "Id": 252,
+         "Namespace": 1
+        },
+        "Body": {
+         "Hash": [36,38,191,114,243,90,22,175,146,245,49,127,28,46,63,67,141,106,133,156,83,250,28,200,145,207,92,68,71,85,88,65],
+         "Salt": [53,3,101,42,13,153,248,73,75,5,89,92,82,8,125,230,228,92,218,217,48,135,166,36,46,92,58,48,3,26,186,170]
+        }
+       }
+    - Name: ChangeTimestamp
+      Id: g=e4537449a5f92090bc15b1fe653954d9
+      Type: PropertyType
+      DataType: UtcTime
+      AccessLevel: Read
+      Value: "2025-03-04T04:54:16.4075424"
+    - Name: History
+      Id: g=0aa9a926766664c2382529f262496c9d
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":252,"Namespace":1},"Body":{"Hash":[36,38,191,114,243,90,22,175,146,245,49,127,28,46,63,67,141,106,133,156,83,250,28,200,145,207,92,68,71,85,88,65],"Salt":[53,3,101,42,13,153,248,73,75,5,89,92,82,8,125,230,228,92,218,217,48,135,166,36,46,92,58,48,3,26,186,170]}}]
+  - Class: Reference
+    Type: HasGroup
+    Target: g=993aba8502e150ef67b7236edff436bf
+  - Class: Reference
+    Type: HasGroup
+    Target: g=11aad1af1b9784bcaaeef22bf59d8ee3

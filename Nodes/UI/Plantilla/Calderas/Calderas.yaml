@@ -1,0 +1,5 @@
+Name: Calderas
+Type: FolderType
+Children:
+- File: Caldera_1/Caldera_1.yaml
+- File: Caldera_2/Caldera_2.yaml
