@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "SCADA_PPW_17_DIC_2024/1.0.0": {
+        "runtime": {
+          "SCADA_PPW_17_DIC_2024.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SCADA_PPW_17_DIC_2024/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

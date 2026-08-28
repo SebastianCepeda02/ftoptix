@@ -1,0 +1,12 @@
+E:\PPW\PPW Backups Finales Marzo 4 de 2025\Wilkin\SCADA Calderas\SCADA_PPW_17_DIC_2025_Desarrollo\ProjectFiles\NetSolution\bin\SCADA_PPW_17_DIC_2024.deps.json
+E:\PPW\PPW Backups Finales Marzo 4 de 2025\Wilkin\SCADA Calderas\SCADA_PPW_17_DIC_2025_Desarrollo\ProjectFiles\NetSolution\bin\SCADA_PPW_17_DIC_2024.dll
+E:\PPW\PPW Backups Finales Marzo 4 de 2025\Wilkin\SCADA Calderas\SCADA_PPW_17_DIC_2025_Desarrollo\ProjectFiles\NetSolution\bin\SCADA_PPW_17_DIC_2024.pdb
+E:\PPW\PPW Backups Finales Marzo 4 de 2025\Wilkin\SCADA Calderas\SCADA_PPW_17_DIC_2025_Desarrollo\ProjectFiles\NetSolution\obj\Debug\SCADA_PPW_17_DIC_2024.csproj.AssemblyReference.cache
+E:\PPW\PPW Backups Finales Marzo 4 de 2025\Wilkin\SCADA Calderas\SCADA_PPW_17_DIC_2025_Desarrollo\ProjectFiles\NetSolution\obj\Debug\SCADA_PPW_17_DIC_2024.GeneratedMSBuildEditorConfig.editorconfig
+E:\PPW\PPW Backups Finales Marzo 4 de 2025\Wilkin\SCADA Calderas\SCADA_PPW_17_DIC_2025_Desarrollo\ProjectFiles\NetSolution\obj\Debug\SCADA_PPW_17_DIC_2024.AssemblyInfoInputs.cache
+E:\PPW\PPW Backups Finales Marzo 4 de 2025\Wilkin\SCADA Calderas\SCADA_PPW_17_DIC_2025_Desarrollo\ProjectFiles\NetSolution\obj\Debug\SCADA_PPW_17_DIC_2024.AssemblyInfo.cs
+E:\PPW\PPW Backups Finales Marzo 4 de 2025\Wilkin\SCADA Calderas\SCADA_PPW_17_DIC_2025_Desarrollo\ProjectFiles\NetSolution\obj\Debug\SCADA_PPW_17_DIC_2024.csproj.CoreCompileInputs.cache
+E:\PPW\PPW Backups Finales Marzo 4 de 2025\Wilkin\SCADA Calderas\SCADA_PPW_17_DIC_2025_Desarrollo\ProjectFiles\NetSolution\obj\Debug\SCADA_PPW_17_DIC_2024.dll
+E:\PPW\PPW Backups Finales Marzo 4 de 2025\Wilkin\SCADA Calderas\SCADA_PPW_17_DIC_2025_Desarrollo\ProjectFiles\NetSolution\obj\Debug\refint\SCADA_PPW_17_DIC_2024.dll
+E:\PPW\PPW Backups Finales Marzo 4 de 2025\Wilkin\SCADA Calderas\SCADA_PPW_17_DIC_2025_Desarrollo\ProjectFiles\NetSolution\obj\Debug\SCADA_PPW_17_DIC_2024.pdb
+E:\PPW\PPW Backups Finales Marzo 4 de 2025\Wilkin\SCADA Calderas\SCADA_PPW_17_DIC_2025_Desarrollo\ProjectFiles\NetSolution\obj\Debug\ref\SCADA_PPW_17_DIC_2024.dll
