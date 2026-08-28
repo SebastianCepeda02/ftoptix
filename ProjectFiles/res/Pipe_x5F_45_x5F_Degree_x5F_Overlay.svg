@@ -1,0 +1,10 @@
+<svg version="1.2" baseProfile="tiny" id="EdgeSVG_TRg51" x="0px" y="0px" width="46.377px" height="36.594px" viewBox="0 0 46.377 36.594" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+  <radialGradient id="SVGID_2_" cx="0.0752" cy="65.9507" r="64.4792" gradientUnits="userSpaceOnUse">
+    <stop offset="0.668" style="stop-color:#000000;stop-opacity:0.5"/>
+    <stop offset="0.7085" style="stop-color:#000000;stop-opacity:0.3"/>
+    <stop offset="0.83" style="stop-color:#000000;stop-opacity:0"/>
+    <stop offset="0.9676" style="stop-color:#000000;stop-opacity:0.3"/>
+    <stop offset="1" style="stop-color:#000000;stop-opacity:0.5"/>
+  </radialGradient>
+  <path fill="url(#SVGID_2_)" d="M0,1v22c11.664,0.009,22.3,5.055,30.113,12.886l15.558-15.555C33.944,8.604,17.826,1.266,0,1z"/>
+</svg>

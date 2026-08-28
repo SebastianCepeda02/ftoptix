@@ -1,0 +1,446 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module version="1">
+    <Name>SCADA_PPW_17_DIC_2024UserDefinedModule</Name>
+    <Company></Company>
+    <Version>0.0.0</Version>
+    <MinUpgradableVersion>0.0.0</MinUpgradableVersion>
+    <Binding name="Net" />
+
+    <Namespaces/>
+
+    <Dependencies>
+        <Core version="0.0.0" />
+        <Binding version="0.0.0" />
+        <Module name="FTOptix.HMIProject.Net" version="0.0.0" />
+    </Dependencies>
+
+    <Nodes/>
+
+    <TypeMappings>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="3b3b14e535420c7e5c4bc0e6a936acb9" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="26242e9ad557e62f4471ccfa2b79ffa5" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="2adab62088b3d33076be56a861ca913f" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="42675da05a85fa835830a381fdbd8b87" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="4f90f47739209ab03d29005b08eacaff" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="2846e7090ccae86dfa48f229464f3b96" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="d99892c40531867b16de16d2e9333b68" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="01a7e8933afd7c95fe894b0859308138" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="3d9c1c948651ee8c33bda01e917a1338" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="a2d78082b95148b69981b8483628d351" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="017fe3ff65a0e1e91243f752bc118070" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="02eb75240b226a3598daae550395e5a6" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="dca7cfe1dc938701e8e243774a71e986" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="c88bcb5601b445f2ea5c35249c1c4902" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="17228b972dc170dad5f34017e729d52d" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="8d0254c9349609b374f7090f84290ff0" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="49856bc8e83af67e29f8df89f398201d" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="64b0863722b0af989ba7fd2bf4d4b03c" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="567300f152c71857c6b11f854a12dc12" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="6596fa95944091b9b6a3dd2ea6589269" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="cfc879939b5a2604f84f0554074dd976" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="079edea5983e50900c8f1a6e66e4ac9a" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="b7f6f00585e0afb2a84d0838abd1f77c" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="cf96af509f9add983111da5de3816e1a" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="866a2ef95f79a34bd8473fcecb13cd0b" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="68099af806a871bc69c6e167f51f9755" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="80965d0ea8625040f2a6ee1a4bf19172" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="73439fa5668c6fb32a07b9f99287f256" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="0f096b496084b911e15790de18d07edf" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="e86e35ecfd6ae40ec77a3ec2674f81cb" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="264fd2047c8cce55eb35a220a29207f4" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="2cf98eb39b1c4486d4df8815e6bf16b2" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="0ce0ec8eb7b7995350cb49bd1f44ed6e" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="533e4dd6adda5d11f36adae7dd084f95" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="72f200c913c257f571e2881d2afb6454" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="2f9b2438a4f338cd956c8b47298f0210" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="20ed1429af3aaf1d933a61e30c18e393" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="b4b099a446e611ea95078561202bc4af" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="abfd73f42409ae21311500b8023c21ee" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="70c62e703df635b9fe38e207a7f15b12" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="76c0ea7ca5e713c4b47cce631cab451c" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="b7d6445558826a1a7069cb0804dccc7f" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="3979442f869d027548956a481b70aec0" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="3b49a028e320ba9b5b2190c00dbef5cc" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="27028ae8e9d0578f0c870177b8854f3e" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="e6468705b0e338094ea431f36d411d7f" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="2b637b2f9094408938819ddb1aca68d4" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="3e2e62aadac7ae735eeaf9c5b651e6e4" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="dad877a97bcf4a138af756d6d6f57f33" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="418715fc73212660d36f4ecb5e5d35b9" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="de5856541ca54ef5225f5092de2a6bf3" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="34cc6aca2710d9251918f56a9766d99b" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="ebf9b3214c2124d0012ebbfdb5b6fb39" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="ec03b541fef369571529f05eca8b1cf6" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="b92e8a793191941d5e0303beb88a408c" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="f9f362204ab64c6e09fc63196de2d4d4" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="57b23d73bbef48f4c7f3e3a6a536883f" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="843490d0cd8db85e7d4d9e20fc8a2032" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="37ed8e9160ea351840f88053ed820b3d" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="55e3bd6a58c958d217d0e7138fe29989" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="f2ce5c77a179a23a46908a6218ed4693" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="2ead298b475f4fd184aa7bdbcd8ab1c4" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="e30049d06d2ea89890172e6bc74011a9" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="673fc58176691d9687ebff6433b0d5df" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="6a71314767a9106404caa4b4af6d066a" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="5d3da93c03615db0536440fd96a7ce95" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="51d19103ff464efd4d50fbf9cda6e51e" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="b0ab7254102e618d4a4b4b8f6048579a" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="728780756e908fdaa3ee28f127f679ba" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="d0fba00ff93f064d6e1cb546eea27209" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="74db7355905c59f0c0aac580c7bb11ec" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="b00c9ea5232a4ef6a8c5856bac30532f" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="d3c08c38e1994ada1004a9c2afa13642" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="8ab21d0b5fe0919362efe423f4bea1f9" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="c1fa87b14437060c173feef7c0720078" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="84dc8efa643407f8b9359de67e2162df" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="d3b3aca94c2f3a847015524f8d99bb6d" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="342e965e563eccdee660726b1c7e22e9" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="c77e1da2877fb8525ee36c931b28b5ec" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="1f74f654fb6708ed536042fea33e060f" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="1e23f937af8aaa4a8c57ad01f6626bb3" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="ce814fddddd607c776a3b9a6e0b90c27" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="53b1bd1b17b4de66926108a7dfdf143e" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="fc0d46c3cf6fc6f7faace8fa13bde2b5" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="SCADA_PPW_17_DIC_2024" guid="2eebfd3def044e747aa57952fc13c70d" />
+            </TargetType>
+        </TypeMapping>
+    </TypeMappings>
+</Module>
