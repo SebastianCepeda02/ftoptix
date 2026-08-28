@@ -1,0 +1,34 @@
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd"[]><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64px" height="64px" viewBox="0 0 112.5 56.25" enable-background="new 0 0 112.5 56.25" xml:space="preserve">
+<g id="Group_Port1">
+	<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="84.1211" y1="56.25" x2="84.1211" y2="0.3687">
+		<stop offset="0" style="stop-color:#006F00" />
+		<stop offset="0.45" style="stop-color:#D6FFD6" />
+		<stop offset="0.55" style="stop-color:#B1FFB1" />
+		<stop offset="0.76" style="stop-color:#4FFF4F" />
+		<stop offset="0.77" style="stop-color:#4BFF4B" />
+		<stop offset="1" style="stop-color:#006F00" />
+	</linearGradient>
+	<path fill="url(#SVGID_1_)" d="M112.5,0.368L55.744,28.104L112.5,56.25V0.368" />
+</g>
+<g id="Group_Port2">
+	<linearGradient id="SVGID_2_" gradientUnits="userSpaceOnUse" x1="28.3774" y1="56.25" x2="28.3774" y2="-0.0308">
+		<stop offset="0" style="stop-color:#006F00" />
+		<stop offset="0.45" style="stop-color:#D6FFD6" />
+		<stop offset="0.55" style="stop-color:#B1FFB1" />
+		<stop offset="0.76" style="stop-color:#4FFF4F" />
+		<stop offset="0.77" style="stop-color:#4BFF4B" />
+		<stop offset="1" style="stop-color:#006F00" />
+	</linearGradient>
+	<path fill="url(#SVGID_2_)" d="M0-0.031l56.755,27.935L0,56.25V-0.031" />
+</g>
+<g id="Group_Ball">
+	<radialGradient id="SVGID_3_" cx="56.2505" cy="28.0142" r="13.1021" gradientUnits="userSpaceOnUse">
+		<stop offset="0" style="stop-color:#D6FFD6" />
+		<stop offset="0.14" style="stop-color:#B9FFB9" />
+		<stop offset="0.4" style="stop-color:#6FFF6F" />
+		<stop offset="0.75" style="stop-color:#00F600" />
+		<stop offset="1" style="stop-color:#009900" />
+	</radialGradient>
+	<circle fill="url(#SVGID_3_)" cx="56.25" cy="28.014" r="13.102" />
+</g>
+</svg>
