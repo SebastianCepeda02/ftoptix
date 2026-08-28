@@ -1,0 +1,83 @@
+Name: I_ANALOGAS
+Type: FolderType
+Children:
+- Name: PRESION_VAPOR
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 171
+  - Name: BitOffset
+    Type: BaseDataVariableType
+    DataType: UInt32
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: ModbusMemoryArea
+  - Name: ArrayUpdateMode
+    Type: BaseDataVariableType
+    DataType: TagArrayUpdateMode
+- Name: TEMP_HOGAR
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 211
+  - Name: MemoryArea
+    Type: BaseDataVariableType
+    DataType: ModbusMemoryArea
+  - Name: NumDiscreteInput
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 100
+- Name: F_VAPOR
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 107
+- Name: NIVEL_AGUA
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 209
+- Name: TEM_SAL_GASES_PIROTU
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 203
+- Name: TEMP_SAL_VAPOR
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 111
+- Name: T_ENT_ECO
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 215
+- Name: APERTURA_DAMPER
+  Type: ModbusTag
+  DataType: Float
+  Children:
+  - Name: NumRegister
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 217

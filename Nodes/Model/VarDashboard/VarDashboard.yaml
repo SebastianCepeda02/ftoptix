@@ -1,0 +1,45 @@
+Name: VarDashboard
+Type: FolderType
+Children:
+- Name: Turno1_Inicio
+  Type: BaseDataVariableType
+  DataType: TimeString
+  Value: "07:00"
+- Name: Turno1_Fin
+  Type: BaseDataVariableType
+  DataType: TimeString
+  Value: "04:00 P.M"
+- Name: Turno2_Inicio
+  Type: BaseDataVariableType
+  DataType: TimeString
+  Value: "04:01 P.M"
+- Name: Turno2_Fin
+  Type: BaseDataVariableType
+  DataType: TimeString
+  Value: "12:00 A.M"
+- Name: Turno3_Inicio
+  Type: BaseDataVariableType
+  DataType: TimeString
+  Value: "12:01 A.M"
+- Name: Turno3_Fin
+  Type: BaseDataVariableType
+  DataType: TimeString
+  Value: "08:00 A.M"
+- Name: Rff_E
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: tte_minuts
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Ce
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Total_rff_e
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Total_tte
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Total_Ce
+  Type: BaseDataVariableType
+  DataType: Int32

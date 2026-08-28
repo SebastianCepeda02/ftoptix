@@ -1,0 +1,168 @@
+Name: CHUMACERA DELANTERA
+Type: FolderType
+Children:
+- Name: DataLogger6
+  Type: BaseObjectType
+  Children:
+  - Name: 'Temperatura Chumacera Delantera TC-2'
+    Type: AnalogItemType
+    DataType: Float
+    Children:
+    - Name: EURange
+      Type: RangeType
+      DataType: Range
+      Children:
+      - Name: Low
+        Type: BaseDataVariableType
+        DataType: Double
+      - Name: High
+        Type: BaseDataVariableType
+        DataType: Double
+  - Name: 'Vibración Chumacera Delantera TC-1'
+    Type: AnalogItemType
+    DataType: Float
+    Children:
+    - Name: EURange
+      Type: RangeType
+      DataType: Range
+      Children:
+      - Name: Low
+        Type: BaseDataVariableType
+        DataType: Double
+      - Name: High
+        Type: BaseDataVariableType
+        DataType: Double
+  - Name: 'GPP Chumacera Delantera TC-2'
+    Type: AnalogItemType
+    DataType: Float
+    Children:
+    - Name: EURange
+      Type: RangeType
+      DataType: Range
+      Children:
+      - Name: Low
+        Type: BaseDataVariableType
+        DataType: Double
+      - Name: High
+        Type: BaseDataVariableType
+        DataType: Double
+  - Name: 'Temperatura Chumacera Trasera TC-2'
+    Type: AnalogItemType
+    DataType: Float
+    Children:
+    - Name: EURange
+      Type: RangeType
+      DataType: Range
+      Children:
+      - Name: Low
+        Type: BaseDataVariableType
+        DataType: Double
+      - Name: High
+        Type: BaseDataVariableType
+        DataType: Double
+  - Name: 'Vibración Chumacera Trasera TC-2'
+    Type: AnalogItemType
+    DataType: Float
+    Children:
+    - Name: EURange
+      Type: RangeType
+      DataType: Range
+      Children:
+      - Name: Low
+        Type: BaseDataVariableType
+        DataType: Double
+      - Name: High
+        Type: BaseDataVariableType
+        DataType: Double
+  - Name: 'GPP Chumasera Trasera TC-2'
+    Type: AnalogItemType
+    DataType: Float
+    Children:
+    - Name: EURange
+      Type: RangeType
+      DataType: Range
+      Children:
+      - Name: Low
+        Type: BaseDataVariableType
+        DataType: Double
+      - Name: High
+        Type: BaseDataVariableType
+        DataType: Double
+- Name: DBColumns
+  Type: BaseDataVariableType
+  DataType: String
+  ValueRank: OneDimension
+  ArrayDimensions: [7]
+  Value: ["LocalTimestamp","Temperatura Chumacera Delantera TC-2","Vibración Chumacera Delantera TC-2","GPP Chumacera Delantera TC-2","Temperatura Chumacera Trasera TC-2","Vibración Chumacera Trasera TC-2","GPP Chumacera Trasera TC-2"]
+- Name: InsertValues
+  Type: BaseDataVariableType
+  DataType: BaseDataType
+  ValueRank: 2
+  ArrayDimensions: [1,7]
+  Value: 
+   {
+    "Type": 12,
+    "Dimensions": [1,7],
+    "Body": [
+     "\u0000","\u0000","\u0000","\u0000","","",""
+    ]
+   }
+- Name: 'TEMP_DEL_TC-2'
+  Id: g=776727b7337c6a1282088966603801c5
+  Type: AnalogItemType
+  DataType: Float
+  Children:
+  - Name: EURange
+    Type: RangeType
+    DataType: Range
+    Children:
+    - Name: Low
+      Type: BaseDataVariableType
+      DataType: Double
+    - Name: High
+      Type: BaseDataVariableType
+      DataType: Double
+  - Name: EngineeringUnits
+    Type: EUInformationType
+    DataType: EUInformation
+    Children:
+    - Name: UnitId
+      Type: BaseDataVariableType
+      DataType: Int32
+      Value: 4408652
+    - Name: DisplayName
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+    - Name: Description
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+- Name: 'VIBRAC_DEL_TC-2'
+  Id: g=87a654e119e36fedf935a384a130cccf
+  Type: AnalogItemType
+  DataType: Float
+  Children:
+  - Name: EURange
+    Type: RangeType
+    DataType: Range
+    Children:
+    - Name: Low
+      Type: BaseDataVariableType
+      DataType: Double
+    - Name: High
+      Type: BaseDataVariableType
+      DataType: Double
+- Name: 'GPP_DEL_TC-2'
+  Id: g=f313e19ec742c6aee1eff29c2f7f1a73
+  Type: AnalogItemType
+  DataType: Float
+  Children:
+  - Name: EURange
+    Type: RangeType
+    DataType: Range
+    Children:
+    - Name: Low
+      Type: BaseDataVariableType
+      DataType: Double
+    - Name: High
+      Type: BaseDataVariableType
+      DataType: Double

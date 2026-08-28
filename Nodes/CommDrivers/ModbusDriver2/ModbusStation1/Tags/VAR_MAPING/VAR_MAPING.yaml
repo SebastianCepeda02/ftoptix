@@ -1,0 +1,8 @@
+Name: VAR_MAPING
+Type: FolderType
+Children:
+- File: D_INPUT/D_INPUT.yaml
+- File: D_OUTPUT/D_OUTPUT.yaml
+- File: I_ANALOGAS/I_ANALOGAS.yaml
+- File: O_ANALOGAS/O_ANALOGAS.yaml
+- File: PLC_VAR/PLC_VAR.yaml

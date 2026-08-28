@@ -1,0 +1,5 @@
+Name: S7TIAPROFINETDriver1
+Type: S7TiaProfinetDriver
+Children:
+- File: S7TIAPROFINETStation1/S7TIAPROFINETStation1.yaml
+- File: S7TIAPROFINETStation2/S7TIAPROFINETStation2.yaml

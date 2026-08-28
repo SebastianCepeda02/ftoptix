@@ -1,0 +1,3939 @@
+Name: Tags
+Type: FolderType
+Children:
+- Name: PLC_1
+  Type: TagStructure
+  DataType: Structure
+  Value: 
+   {
+    "Type": 22,
+    "Body": {
+     "TypeId": {
+      "IdType": 0,
+      "Id": 0,
+      "Namespace": -1
+     },
+     "Body":    {}
+    }
+   }
+  Children:
+  - Name: LISTA DE DB
+    Type: TagStructure
+    DataType: Structure
+    Value: 
+     {
+      "Type": 22,
+      "Body": {
+       "TypeId": {
+        "IdType": 0,
+        "Id": 0,
+        "Namespace": -1
+       },
+       "Body":    {}
+      }
+     }
+    Children:
+    - Name: SEN
+      Type: TagStructure
+      DataType: Structure
+      Value: 
+       {
+        "Type": 22,
+        "Body": {
+         "TypeId": {
+          "IdType": 0,
+          "Id": 0,
+          "Namespace": -1
+         },
+         "Body":    {}
+        }
+       }
+      Children:
+      - Name: DEC
+        Type: TagStructure
+        DataType: Structure
+        Value: 
+         {
+          "Type": 22,
+          "Body": {
+           "TypeId": {
+            "IdType": 0,
+            "Id": 0,
+            "Namespace": -1
+           },
+           "Body":    {}
+          }
+         }
+        Children:
+        - Name: TAM
+          Type: TagStructure
+          DataType: Structure
+          Value: 
+           {
+            "Type": 22,
+            "Body": {
+             "TypeId": {
+              "IdType": 0,
+              "Id": 0,
+              "Namespace": -1
+             },
+             "Body":    {}
+            }
+           }
+          Children:
+          - Name: SET
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: MIN
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DEC.TAM.SET.MIN"
+            - Name: MAX
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DEC.TAM.SET.MAX"
+          - Name: LEI
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: RPM
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DEC.TAM.LEI.RPM"
+            - Name: DMA
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DEC.TAM.LEI.DMA"
+            - Name: DMI
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DEC.TAM.LEI.DMI"
+        - Name: CAR
+          Type: TagStructure
+          DataType: Structure
+          Value: 
+           {
+            "Type": 22,
+            "Body": {
+             "TypeId": {
+              "IdType": 0,
+              "Id": 0,
+              "Namespace": -1
+             },
+             "Body":    {}
+            }
+           }
+          Children:
+          - Name: SET
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: MIN
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DEC.CAR.SET.MIN"
+            - Name: MAX
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DEC.CAR.SET.MAX"
+          - Name: LEI
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: RPM
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DEC.CAR.LEI.RPM"
+            - Name: DMA
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DEC.CAR.LEI.DMA"
+            - Name: DMI
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DEC.CAR.LEI.DMI"
+        - Name: ELC
+          Type: TagStructure
+          DataType: Structure
+          Value: 
+           {
+            "Type": 22,
+            "Body": {
+             "TypeId": {
+              "IdType": 0,
+              "Id": 0,
+              "Namespace": -1
+             },
+             "Body":    {}
+            }
+           }
+          Children:
+          - Name: CMD
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: SEL
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DEC.ELC.CMD.SEL"
+          - Name: LEI
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: ELC
+              Type: S7TiaProfinetTag
+              DataType: Float
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DEC.ELC.LEI.ELC"
+      - Name: ALM
+        Type: TagStructure
+        DataType: Structure
+        Value: 
+         {
+          "Type": 22,
+          "Body": {
+           "TypeId": {
+            "IdType": 0,
+            "Id": 0,
+            "Namespace": -1
+           },
+           "Body":    {}
+          }
+         }
+        Children:
+        - Name: TAN
+          Type: TagStructure
+          DataType: Structure
+          Value: 
+           {
+            "Type": 22,
+            "Body": {
+             "TypeId": {
+              "IdType": 0,
+              "Id": 0,
+              "Namespace": -1
+             },
+             "Body":    {}
+            }
+           }
+          Children:
+          - Name: CMD
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: MAN
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.ALM.TAN.CMD.MAN"
+            - Name: SEL
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.ALM.TAN.CMD.SEL"
+          - Name: SET
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: TPA
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.ALM.TAN.SET.TPA"
+            - Name: TPB
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.ALM.TAN.SET.TPB"
+            - Name: SBA
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.ALM.TAN.SET.SBA"
+            - Name: RBA
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.ALM.TAN.SET.RBA"
+            - Name: SAL
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.ALM.TAN.SET.SAL"
+            - Name: RAL
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.ALM.TAN.SET.RAL"
+          - Name: LEI
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: BAI
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.ALM.TAN.LEI.BAI"
+            - Name: ALT
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.ALM.TAN.LEI.ALT"
+            - Name: TPB
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.ALM.TAN.LEI.TPB"
+            - Name: TPA
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.ALM.TAN.LEI.TPA"
+            - Name: SEL
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.ALM.TAN.LEI.SEL"
+            - Name: NIV
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.ALM.TAN.LEI.NIV"
+      - Name: DES
+        Type: TagStructure
+        DataType: Structure
+        Value: 
+         {
+          "Type": 22,
+          "Body": {
+           "TypeId": {
+            "IdType": 0,
+            "Id": 0,
+            "Namespace": -1
+           },
+           "Body":    {}
+          }
+         }
+        Children:
+        - Name: TAN
+          Type: TagStructure
+          DataType: Structure
+          Value: 
+           {
+            "Type": 22,
+            "Body": {
+             "TypeId": {
+              "IdType": 0,
+              "Id": 0,
+              "Namespace": -1
+             },
+             "Body":    {}
+            }
+           }
+          Children:
+          - Name: CMD
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: MAN
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DES.TAN.CMD.MAN"
+            - Name: SEL
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DES.TAN.CMD.SEL"
+          - Name: SET
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: TPA
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DES.TAN.SET.TPA"
+            - Name: TPB
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DES.TAN.SET.TPB"
+            - Name: SBA
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DES.TAN.SET.SBA"
+            - Name: RBA
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DES.TAN.SET.RBA"
+            - Name: SAL
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DES.TAN.SET.SAL"
+            - Name: RAL
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DES.TAN.SET.RAL"
+          - Name: LEI
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: BAI
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DES.TAN.LEI.BAI"
+            - Name: ALT
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DES.TAN.LEI.ALT"
+            - Name: TPB
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DES.TAN.LEI.TPB"
+            - Name: TPA
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DES.TAN.LEI.TPA"
+            - Name: SEL
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DES.TAN.LEI.SEL"
+            - Name: NIV
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.DES.TAN.LEI.NIV"
+      - Name: FLC
+        Type: TagStructure
+        DataType: Structure
+        Value: 
+         {
+          "Type": 22,
+          "Body": {
+           "TypeId": {
+            "IdType": 0,
+            "Id": 0,
+            "Namespace": -1
+           },
+           "Body":    {}
+          }
+         }
+        Children:
+        - Name: TA1
+          Type: TagStructure
+          DataType: Structure
+          Value: 
+           {
+            "Type": 22,
+            "Body": {
+             "TypeId": {
+              "IdType": 0,
+              "Id": 0,
+              "Namespace": -1
+             },
+             "Body":    {}
+            }
+           }
+          Children:
+          - Name: CMD
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: MAN
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.FLC.TA1.CMD.MAN"
+            - Name: SEL
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.FLC.TA1.CMD.SEL"
+          - Name: SET
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: TPA
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.FLC.TA1.SET.TPA"
+            - Name: TPB
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.FLC.TA1.SET.TPB"
+          - Name: LEI
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: BAI
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.FLC.TA1.LEI.BAI"
+            - Name: ALT
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.FLC.TA1.LEI.ALT"
+            - Name: TPB
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.FLC.TA1.LEI.TPB"
+            - Name: TPA
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.FLC.TA1.LEI.TPA"
+            - Name: SEL
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.FLC.TA1.LEI.SEL"
+        - Name: TA2
+          Type: TagStructure
+          DataType: Structure
+          Value: 
+           {
+            "Type": 22,
+            "Body": {
+             "TypeId": {
+              "IdType": 0,
+              "Id": 0,
+              "Namespace": -1
+             },
+             "Body":    {}
+            }
+           }
+          Children:
+          - Name: CMD
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: MAN
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.FLC.TA2.CMD.MAN"
+            - Name: SEL
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.FLC.TA2.CMD.SEL"
+          - Name: SET
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: TPA
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.FLC.TA2.SET.TPA"
+            - Name: TPB
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.FLC.TA2.SET.TPB"
+          - Name: LEI
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: BAI
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.FLC.TA2.LEI.BAI"
+            - Name: ALT
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.FLC.TA2.LEI.ALT"
+            - Name: TPB
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.FLC.TA2.LEI.TPB"
+            - Name: TPA
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.FLC.TA2.LEI.TPA"
+            - Name: SEL
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.SEN.FLC.TA2.LEI.SEL"
+    - Name: DEC
+      Type: TagStructure
+      DataType: Structure
+      Value: 
+       {
+        "Type": 22,
+        "Body": {
+         "TypeId": {
+          "IdType": 0,
+          "Id": 0,
+          "Namespace": -1
+         },
+         "Body":    {}
+        }
+       }
+      Children:
+      - Name: DEC
+        Type: TagStructure
+        DataType: Structure
+        Value: 
+         {
+          "Type": 22,
+          "Body": {
+           "TypeId": {
+            "IdType": 0,
+            "Id": 0,
+            "Namespace": -1
+           },
+           "Body":    {}
+          }
+         }
+        Children:
+        - Name: MOT
+          Type: TagStructure
+          DataType: Structure
+          Value: 
+           {
+            "Type": 22,
+            "Body": {
+             "TypeId": {
+              "IdType": 0,
+              "Id": 0,
+              "Namespace": -1
+             },
+             "Body":    {}
+            }
+           }
+          Children:
+          - Name: CMD
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: LIG
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.MOT.CMD.LIG"
+            - Name: MAN
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.MOT.CMD.MAN"
+            - Name: RHO
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.MOT.CMD.RHO"
+            - Name: SEL
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.MOT.CMD.SEL"
+            - Name: REV
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.MOT.CMD.REV"
+          - Name: SET
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: COR
+              Type: S7TiaProfinetTag
+              DataType: Float
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.MOT.SET.COR"
+            - Name: TPP
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.MOT.SET.TPP"
+            - Name: FES
+              Type: S7TiaProfinetTag
+              DataType: Float
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.MOT.SET.FES"
+            - Name: VEL
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.MOT.SET.VEL"
+          - Name: LEI
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: FRP
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.MOT.LEI.FRP"
+            - Name: RUN
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.MOT.LEI.RUN"
+            - Name: HAB
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.MOT.LEI.HAB"
+            - Name: VEL
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.MOT.LEI.VEL"
+            - Name: COR
+              Type: S7TiaProfinetTag
+              DataType: Float
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.MOT.LEI.COR"
+            - Name: STS
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.MOT.LEI.STS"
+            - Name: SIT
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.MOT.LEI.SIT"
+            - Name: CSM
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.MOT.LEI.CSM"
+            - Name: HOR
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.MOT.LEI.HOR"
+            - Name: DEF
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.MOT.LEI.DEF"
+            - Name: FAL
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.MOT.LEI.FAL"
+            - Name: ALA
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.MOT.LEI.ALA"
+            - Name: DGE
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.MOT.LEI.DGE"
+            - Name: DSC
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.MOT.LEI.DSC"
+        - Name: PID
+          Type: TagStructure
+          DataType: Structure
+          Value: 
+           {
+            "Type": 22,
+            "Body": {
+             "TypeId": {
+              "IdType": 0,
+              "Id": 0,
+              "Namespace": -1
+             },
+             "Body":    {}
+            }
+           }
+          Children:
+          - Name: CMD
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: LIG
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.PID.CMD.LIG"
+          - Name: SET
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: COR
+              Type: S7TiaProfinetTag
+              DataType: Float
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.PID.SET.COR"
+            - Name: KP
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.PID.SET.KP"
+            - Name: KI
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.PID.SET.KI"
+            - Name: KD
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.PID.SET.KD"
+          - Name: LEI
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: AUX
+              Type: S7TiaProfinetTag
+              DataType: Float
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.PID.LEI.AUX"
+            - Name: VEL
+              Type: S7TiaProfinetTag
+              DataType: Float
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.PID.LEI.VEL"
+        - Name: PRO
+          Type: TagStructure
+          DataType: Structure
+          Value: 
+           {
+            "Type": 22,
+            "Body": {
+             "TypeId": {
+              "IdType": 0,
+              "Id": 0,
+              "Namespace": -1
+             },
+             "Body":    {}
+            }
+           }
+          Children:
+          - Name: CMD
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: LIG
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.PRO.CMD.LIG"
+            - Name: TER
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.PRO.CMD.TER"
+          - Name: SET
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: VEL
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.PRO.SET.VEL"
+          - Name: LEI
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: CNF
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.PRO.LEI.CNF"
+            - Name: TER
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.PRO.LEI.TER"
+            - Name: HAB
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.PRO.LEI.HAB"
+        - Name: HIG
+          Type: TagStructure
+          DataType: Structure
+          Value: 
+           {
+            "Type": 22,
+            "Body": {
+             "TypeId": {
+              "IdType": 0,
+              "Id": 0,
+              "Namespace": -1
+             },
+             "Body":    {}
+            }
+           }
+          Children:
+          - Name: CMD
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: LIG
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.HIG.CMD.LIG"
+            - Name: DES
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.HIG.CMD.DES"
+          - Name: SET
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: TPO
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.HIG.SET.TPO"
+            - Name: CIC
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.HIG.SET.CIC"
+            - Name: VEL
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.HIG.SET.VEL"
+            - Name: MIN
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.HIG.SET.MIN"
+            - Name: MAX
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.HIG.SET.MAX"
+          - Name: LEI
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: TPO
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.HIG.LEI.TPO"
+            - Name: CIC
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.HIG.LEI.CIC"
+            - Name: FIM
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.HIG.LEI.FIM"
+            - Name: CNF
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DEC.HIG.LEI.CNF"
+      - Name: ALM
+        Type: TagStructure
+        DataType: Structure
+        Value: 
+         {
+          "Type": 22,
+          "Body": {
+           "TypeId": {
+            "IdType": 0,
+            "Id": 0,
+            "Namespace": -1
+           },
+           "Body":    {}
+          }
+         }
+        Children:
+        - Name: BBA
+          Type: TagStructure
+          DataType: Structure
+          Value: 
+           {
+            "Type": 22,
+            "Body": {
+             "TypeId": {
+              "IdType": 0,
+              "Id": 0,
+              "Namespace": -1
+             },
+             "Body":    {}
+            }
+           }
+          Children:
+          - Name: CMD
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: LIG
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.CMD.LIG"
+            - Name: INT
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.CMD.INT"
+            - Name: MA1
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.CMD.MA1"
+            - Name: MA2
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.CMD.MA2"
+            - Name: RH1
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.CMD.RH1"
+            - Name: RH2
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.CMD.RH2"
+            - Name: SEL
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.CMD.SEL"
+            - Name: REV
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.CMD.REV"
+          - Name: SET
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: VEL
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.SET.VEL"
+            - Name: TPD
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.SET.TPD"
+          - Name: LEI
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: DEF
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.LEI.DEF"
+            - Name: HAB
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.LEI.HAB"
+            - Name: HA1
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.LEI.HA1"
+            - Name: HA2
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.LEI.HA2"
+            - Name: FRP
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.LEI.FRP"
+            - Name: RUN
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.LEI.RUN"
+            - Name: VEL
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.LEI.VEL"
+            - Name: ST1
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.LEI.ST1"
+            - Name: ST2
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.LEI.ST2"
+            - Name: CSM
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.LEI.CSM"
+            - Name: COR
+              Type: S7TiaProfinetTag
+              DataType: Float
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.LEI.COR"
+            - Name: ALA
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.LEI.ALA"
+            - Name: FAL
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.LEI.FAL"
+            - Name: HO1
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.LEI.HO1"
+            - Name: HO2
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.ALM.BBA.LEI.HO2"
+      - Name: DES
+        Type: TagStructure
+        DataType: Structure
+        Value: 
+         {
+          "Type": 22,
+          "Body": {
+           "TypeId": {
+            "IdType": 0,
+            "Id": 0,
+            "Namespace": -1
+           },
+           "Body":    {}
+          }
+         }
+        Children:
+        - Name: BBA
+          Type: TagStructure
+          DataType: Structure
+          Value: 
+           {
+            "Type": 22,
+            "Body": {
+             "TypeId": {
+              "IdType": 0,
+              "Id": 0,
+              "Namespace": -1
+             },
+             "Body":    {}
+            }
+           }
+          Children:
+          - Name: CMD
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: LIG
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.CMD.LIG"
+            - Name: INT
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.CMD.INT"
+            - Name: MA1
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.CMD.MA1"
+            - Name: MA2
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.CMD.MA2"
+            - Name: RH1
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.CMD.RH1"
+            - Name: RH2
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.CMD.RH2"
+            - Name: SEL
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.CMD.SEL"
+            - Name: REV
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.CMD.REV"
+          - Name: SET
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: VEL
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.SET.VEL"
+            - Name: TPD
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.SET.TPD"
+          - Name: LEI
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: DEF
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.LEI.DEF"
+            - Name: HAB
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.LEI.HAB"
+            - Name: HA1
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.LEI.HA1"
+            - Name: HA2
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.LEI.HA2"
+            - Name: FRP
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.LEI.FRP"
+            - Name: RUN
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.LEI.RUN"
+            - Name: VEL
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.LEI.VEL"
+            - Name: ST1
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.LEI.ST1"
+            - Name: ST2
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.LEI.ST2"
+            - Name: CSM
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.LEI.CSM"
+            - Name: COR
+              Type: S7TiaProfinetTag
+              DataType: Float
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.LEI.COR"
+            - Name: ALA
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.LEI.ALA"
+            - Name: FAL
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.LEI.FAL"
+            - Name: HO1
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.LEI.HO1"
+            - Name: HO2
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.DES.BBA.LEI.HO2"
+      - Name: FLC
+        Type: TagStructure
+        DataType: Structure
+        Value: 
+         {
+          "Type": 22,
+          "Body": {
+           "TypeId": {
+            "IdType": 0,
+            "Id": 0,
+            "Namespace": -1
+           },
+           "Body":    {}
+          }
+         }
+        Children:
+        - Name: BBA
+          Type: TagStructure
+          DataType: Structure
+          Value: 
+           {
+            "Type": 22,
+            "Body": {
+             "TypeId": {
+              "IdType": 0,
+              "Id": 0,
+              "Namespace": -1
+             },
+             "Body":    {}
+            }
+           }
+          Children:
+          - Name: CMD
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: LIG
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.CMD.LIG"
+            - Name: INT
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.CMD.INT"
+            - Name: MA1
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.CMD.MA1"
+            - Name: MA2
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.CMD.MA2"
+            - Name: RH1
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.CMD.RH1"
+            - Name: RH2
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.CMD.RH2"
+            - Name: SEL
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.CMD.SEL"
+            - Name: REV
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.CMD.REV"
+          - Name: SET
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: VEL
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.SET.VEL"
+            - Name: TPD
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.SET.TPD"
+          - Name: LEI
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: DEF
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.LEI.DEF"
+            - Name: HAB
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.LEI.HAB"
+            - Name: HA1
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.LEI.HA1"
+            - Name: HA2
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.LEI.HA2"
+            - Name: FRP
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.LEI.FRP"
+            - Name: RUN
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.LEI.RUN"
+            - Name: VEL
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.LEI.VEL"
+            - Name: ST1
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.LEI.ST1"
+            - Name: ST2
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.LEI.ST2"
+            - Name: CSM
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.LEI.CSM"
+            - Name: COR
+              Type: S7TiaProfinetTag
+              DataType: Float
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.LEI.COR"
+            - Name: ALA
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.LEI.ALA"
+            - Name: FAL
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.LEI.FAL"
+            - Name: HO1
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.LEI.HO1"
+            - Name: HO2
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.BBA.LEI.HO2"
+        - Name: AG1
+          Type: TagStructure
+          DataType: Structure
+          Value: 
+           {
+            "Type": 22,
+            "Body": {
+             "TypeId": {
+              "IdType": 0,
+              "Id": 0,
+              "Namespace": -1
+             },
+             "Body":    {}
+            }
+           }
+          Children:
+          - Name: CMD
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: LIG
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.CMD.LIG"
+            - Name: INT
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.CMD.INT"
+            - Name: MA1
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.CMD.MA1"
+            - Name: MA2
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.CMD.MA2"
+            - Name: RH1
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.CMD.RH1"
+            - Name: RH2
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.CMD.RH2"
+            - Name: SEL
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.CMD.SEL"
+            - Name: REV
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.CMD.REV"
+          - Name: SET
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: VEL
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.SET.VEL"
+            - Name: TPD
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.SET.TPD"
+          - Name: LEI
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: DEF
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.LEI.DEF"
+            - Name: HAB
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.LEI.HAB"
+            - Name: HA1
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.LEI.HA1"
+            - Name: HA2
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.LEI.HA2"
+            - Name: FRP
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.LEI.FRP"
+            - Name: RUN
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.LEI.RUN"
+            - Name: VEL
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.LEI.VEL"
+            - Name: ST1
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.LEI.ST1"
+            - Name: ST2
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.LEI.ST2"
+            - Name: CSM
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.LEI.CSM"
+            - Name: COR
+              Type: S7TiaProfinetTag
+              DataType: Float
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.LEI.COR"
+            - Name: ALA
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.LEI.ALA"
+            - Name: FAL
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.LEI.FAL"
+            - Name: HO1
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.LEI.HO1"
+            - Name: HO2
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG1.LEI.HO2"
+        - Name: AG2
+          Type: TagStructure
+          DataType: Structure
+          Value: 
+           {
+            "Type": 22,
+            "Body": {
+             "TypeId": {
+              "IdType": 0,
+              "Id": 0,
+              "Namespace": -1
+             },
+             "Body":    {}
+            }
+           }
+          Children:
+          - Name: CMD
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: LIG
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.CMD.LIG"
+            - Name: INT
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.CMD.INT"
+            - Name: MA1
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.CMD.MA1"
+            - Name: MA2
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.CMD.MA2"
+            - Name: RH1
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.CMD.RH1"
+            - Name: RH2
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.CMD.RH2"
+            - Name: SEL
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.CMD.SEL"
+            - Name: REV
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.CMD.REV"
+          - Name: SET
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: VEL
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.SET.VEL"
+            - Name: TPD
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.SET.TPD"
+          - Name: LEI
+            Type: TagStructure
+            DataType: Structure
+            Value: 
+             {
+              "Type": 22,
+              "Body": {
+               "TypeId": {
+                "IdType": 0,
+                "Id": 0,
+                "Namespace": -1
+               },
+               "Body":    {}
+              }
+             }
+            Children:
+            - Name: DEF
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.LEI.DEF"
+            - Name: HAB
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.LEI.HAB"
+            - Name: HA1
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.LEI.HA1"
+            - Name: HA2
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.LEI.HA2"
+            - Name: FRP
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.LEI.FRP"
+            - Name: RUN
+              Type: S7TiaProfinetTag
+              DataType: Boolean
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.LEI.RUN"
+            - Name: VEL
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.LEI.VEL"
+            - Name: ST1
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.LEI.ST1"
+            - Name: ST2
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.LEI.ST2"
+            - Name: CSM
+              Type: S7TiaProfinetTag
+              DataType: Int16
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.LEI.CSM"
+            - Name: COR
+              Type: S7TiaProfinetTag
+              DataType: Float
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.LEI.COR"
+            - Name: ALA
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.LEI.ALA"
+            - Name: FAL
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.LEI.FAL"
+            - Name: HO1
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.LEI.HO1"
+            - Name: HO2
+              Type: S7TiaProfinetTag
+              DataType: Int32
+              Children:
+              - Name: SymbolName
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PLC_1.Blocks.LISTA DE DB.DEC.FLC.AG2.LEI.HO2"
+  - Name: Default tag table
+    Type: TagStructure
+    DataType: Structure
+    Value: 
+     {
+      "Type": 22,
+      "Body": {
+       "TypeId": {
+        "IdType": 0,
+        "Id": 0,
+        "Namespace": -1
+       },
+       "Body":    {}
+      }
+     }
+    Children:
+    - Name: SENS_RPM_TAMBOR_DECANTER
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.SENS_RPM_TAMBOR_DECANTER"
+    - Name: SENS_RPM_CARACOL_DECANTER
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.SENS_RPM_CARACOL_DECANTER"
+    - Name: SENS_FREQ_TAMBOR DECANTER
+      Type: S7TiaProfinetTag
+      DataType: UInt32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.SENS_FREQ_TAMBOR DECANTER"
+    - Name: SENS_FREQ_ CARACOL DECANTER
+      Type: S7TiaProfinetTag
+      DataType: UInt32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.SENS_FREQ_ CARACOL DECANTER"
+    - Name: alarmes
+      Type: S7TiaProfinetTag
+      DataType: UInt16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.alarmes"
+    - Name: alarme  8
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.alarme  8"
+    - Name: alarme 9
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.alarme 9"
+    - Name: alarme 10
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.alarme 10"
+    - Name: alarme 11
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.alarme 11"
+    - Name: alarme 12
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.alarme 12"
+    - Name: alarme 13
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.alarme 13"
+    - Name: alarme 14
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.alarme 14"
+    - Name: alarme 15
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.alarme 15"
+    - Name: alarme 16
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.alarme 16"
+    - Name: DEFEITOS_1
+      Type: S7TiaProfinetTag
+      DataType: UInt16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.DEFEITOS_1"
+    - Name: DEFEITO_RPM_IGUAL
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.DEFEITO_RPM_IGUAL"
+    - Name: DEFEITO_RPM_MINIMO_TAMBOR
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.DEFEITO_RPM_MINIMO_TAMBOR"
+    - Name: DEFEITO_RPM_MAXIMO_TAMBOR
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.DEFEITO_RPM_MAXIMO_TAMBOR"
+    - Name: DEFEITO_RPM_MINIMO_CARACOL
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.DEFEITO_RPM_MINIMO_CARACOL"
+    - Name: DEFEITO_RPM_MAXIMO_CARACOL
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.DEFEITO_RPM_MAXIMO_CARACOL"
+    - Name: DEFEITO_BOMBA_1_ALIMENTACAO
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.DEFEITO_BOMBA_1_ALIMENTACAO"
+    - Name: DEFEITO_BOMBA_2_ALIMENTACAO
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.DEFEITO_BOMBA_2_ALIMENTACAO"
+    - Name: DEFEITO_BOMBA_1_DESARENADOR
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.DEFEITO_BOMBA_1_DESARENADOR"
+    - Name: DEFEITOS_2
+      Type: S7TiaProfinetTag
+      DataType: UInt16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.DEFEITOS_2"
+    - Name: falha_21
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.falha_21"
+    - Name: falha_22
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.falha_22"
+    - Name: falha_23
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.falha_23"
+    - Name: falha_24
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.falha_24"
+    - Name: falha_25
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.falha_25"
+    - Name: falha_26
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.falha_26"
+    - Name: falha_27
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.falha_27"
+    - Name: falha_28
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.falha_28"
+    - Name: falha_29
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.falha_29"
+    - Name: falha_30
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.falha_30"
+    - Name: falha_31
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.falha_31"
+    - Name: falha_32
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.falha_32"
+    - Name: falha_33
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.falha_33"
+    - Name: falha_34
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.falha_34"
+    - Name: DEFEITO_SOBRE_CORRENTE_DECANTER
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.DEFEITO_SOBRE_CORRENTE_DECANTER"
+    - Name: SEL_BBA_ALM1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.SEL_BBA_ALM1"
+    - Name: SIS_EME_ACI_CNF
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.SIS_EME_ACI_CNF"
+    - Name: defeito_21
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.defeito_21"
+    - Name: DEFEITO_INVERSOR_DECANTER
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.DEFEITO_INVERSOR_DECANTER"
+    - Name: DEFEITO_BOMBA_2_DESARENADOR
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.DEFEITO_BOMBA_2_DESARENADOR"
+    - Name: defeito_19
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.defeito_19"
+    - Name: defeito_20
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.defeito_20"
+    - Name: SIS_REM_LOC_CMD_SEL
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.SIS_REM_LOC_CMD_SEL"
+    - Name: SIS_COM_SET_ ID
+      Type: S7TiaProfinetTag
+      DataType: Int16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.SIS_COM_SET_ ID"
+    - Name: LIGA_DECANTER
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.LIGA_DECANTER"
+    - Name: SEL_BBA_DES1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.SEL_BBA_DES1"
+    - Name: CONF_BBA1_ALM
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.CONF_BBA1_ALM"
+    - Name: REFERENCIA_DE_CORRENTE
+      Type: S7TiaProfinetTag
+      DataType: Int16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.REFERENCIA_DE_CORRENTE"
+    - Name: SEL_BBA_DES2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.SEL_BBA_DES2"
+    - Name: CONF_BBA2_ALM
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.CONF_BBA2_ALM"
+    - Name: SKILL_NIVEL_BAIXO_TQ_ALM
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.SKILL_NIVEL_BAIXO_TQ_ALM"
+    - Name: HAB_BOMBA_ALIMENTACAO
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.HAB_BOMBA_ALIMENTACAO"
+    - Name: DESLIGA_DECANTER
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.DESLIGA_DECANTER"
+    - Name: CONF_FALHA_INV_DECANTER
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.CONF_FALHA_INV_DECANTER"
+    - Name: CONF_FDR_DECANTER
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.CONF_FDR_DECANTER"
+    - Name: DEF_INV_BBA_ALM
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.DEF_INV_BBA_ALM"
+    - Name: SKILL_ANALOGICO_RESERVA_2
+      Type: S7TiaProfinetTag
+      DataType: Int16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.SKILL_ANALOGICO_RESERVA_2"
+    - Name: SEL_BBA_ALM2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.SEL_BBA_ALM2"
+    - Name: HAB_BOMBA_DESARENADOR
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.HAB_BOMBA_DESARENADOR"
+    - Name: CONF_EMERGENCIA
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.CONF_EMERGENCIA"
+    - Name: RESET_PAINEL
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.RESET_PAINEL"
+    - Name: HAB_DECANTER
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.HAB_DECANTER"
+    - Name: SINAL_BOMBA_DESARENADOR
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.SINAL_BOMBA_DESARENADOR"
+    - Name: SINAL_BOTAO_DECANTER
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.SINAL_BOTAO_DECANTER"
+    - Name: SINAL_BOTAO_BOMBA
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.SINAL_BOTAO_BOMBA"
+    - Name: LIGA_PRODUCAO
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.LIGA_PRODUCAO"
+    - Name: LIGA_HIGIENIZACAO
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.LIGA_HIGIENIZACAO"
+    - Name: AUX_KP
+      Type: S7TiaProfinetTag
+      DataType: Float
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.AUX_KP"
+    - Name: AUX_KI
+      Type: S7TiaProfinetTag
+      DataType: Float
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.AUX_KI"
+    - Name: AUX_KD
+      Type: S7TiaProfinetTag
+      DataType: Float
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.AUX_KD"
+    - Name: DEFEITO_GERAL_DECANTER
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.DEFEITO_GERAL_DECANTER"
+    - Name: STATUS_WORD
+      Type: S7TiaProfinetTag
+      DataType: UInt16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.STATUS_WORD"
+    - Name: STS_WRD_0
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.STS_WRD_0"
+    - Name: STS_WRD_3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.STS_WRD_3"
+    - Name: STS_WRD_1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.STS_WRD_1"
+    - Name: STS_WRD_2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.STS_WRD_2"
+    - Name: STS_WRD_4
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.STS_WRD_4"
+    - Name: STS_WRD_5
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.STS_WRD_5"
+    - Name: STS_WRD_6
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.STS_WRD_6"
+    - Name: STS_WRD_7
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.STS_WRD_7"
+    - Name: STS_WRD_8
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.STS_WRD_8"
+    - Name: STS_WRD_9
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.STS_WRD_9"
+    - Name: STS_WRD_10
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.STS_WRD_10"
+    - Name: STS_WRD_11
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.STS_WRD_11"
+    - Name: STS_WRD_12
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.STS_WRD_12"
+    - Name: STS_WRD_13
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.STS_WRD_13"
+    - Name: STS_WRD_14
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.STS_WRD_14"
+    - Name: STS_WRD_15
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.STS_WRD_15"
+    - Name: PV_VEL_DEC
+      Type: S7TiaProfinetTag
+      DataType: Float
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.PV_VEL_DEC"
+    - Name: DEC_MOT_CMD_LIG_AUX
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.DEC_MOT_CMD_LIG_AUX"
+    - Name: DEC_HIG_CMD_LIG_AUX
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.DEC_HIG_CMD_LIG_AUX"
+    - Name: DEC_PRO_CMD_LIG_AUX
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.DEC_PRO_CMD_LIG_AUX"
+    - Name: FIM_HIG_AUX
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.FIM_HIG_AUX"
+    - Name: BBA_ALM_LEI_VEL_AUX
+      Type: S7TiaProfinetTag
+      DataType: Int16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.BBA_ALM_LEI_VEL_AUX"
+    - Name: LIG_DES
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.LIG_DES"
+    - Name: sp
+      Type: S7TiaProfinetTag
+      DataType: Int16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.sp"
+    - Name: DESLIGA_BBA_DESARENADOR
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.DESLIGA_BBA_DESARENADOR"
+    - Name: LIGA_BBA_DESARENADOR
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.LIGA_BBA_DESARENADOR"
+    - Name: CONF_INV_BBA_DES
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.CONF_INV_BBA_DES"
+    - Name: CONF_BBA1_DES
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.CONF_BBA1_DES"
+    - Name: CONF_BBA2_DES
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.CONF_BBA2_DES"
+    - Name: NIVEL_TANQUE_ALM
+      Type: S7TiaProfinetTag
+      DataType: Int16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.NIVEL_TANQUE_ALM"
+    - Name: NIVEL_TANQUE_DES
+      Type: S7TiaProfinetTag
+      DataType: Int16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.NIVEL_TANQUE_DES"
+    - Name: SKILL_ANALOGICO_RESERVA_3
+      Type: S7TiaProfinetTag
+      DataType: Int16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.SKILL_ANALOGICO_RESERVA_3"
+    - Name: SKILL_ANALOGICO_RESERVA_4
+      Type: S7TiaProfinetTag
+      DataType: Int16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.SKILL_ANALOGICO_RESERVA_4"
+    - Name: REFERENCIA VELOCIDADE DECANTER
+      Type: S7TiaProfinetTag
+      DataType: Int16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.REFERENCIA VELOCIDADE DECANTER"
+    - Name: REFERENICA VELOCIDADE ALIMENTACAO
+      Type: S7TiaProfinetTag
+      DataType: Int16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.REFERENICA VELOCIDADE ALIMENTACAO"
+    - Name: REFERENCIA VELOCIDADE DESARENADOR
+      Type: S7TiaProfinetTag
+      DataType: Int16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.REFERENCIA VELOCIDADE DESARENADOR"
+    - Name: SKILL_ANALOGICO_RESERVA_5
+      Type: S7TiaProfinetTag
+      DataType: Int16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.SKILL_ANALOGICO_RESERVA_5"
+    - Name: SINAL_BOTAO_DECANTER_AUX
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Default tag table.SINAL_BOTAO_DECANTER_AUX"

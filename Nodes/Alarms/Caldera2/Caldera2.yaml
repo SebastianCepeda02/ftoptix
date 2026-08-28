@@ -1,0 +1,1678 @@
+Name: Caldera2
+Id: g=fb0d1a3ed3150b5f56a7f823574c3707
+Type: FolderType
+Children:
+- Name: Bajo Nivel Warrick
+  Id: g=69c6b29292b861ada46b693ea85fb509
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=bd00dd8a4f72f6b68cb778d6ba2ddecf
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=a675b5ce4eb3e19e431d0787d5112968
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=00b1ffd6884d8d714555435147ba9cbe
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/ModbusDriver3/ModbusStation1/Tags/VAR_MAPING/D_INPUT/LSLL_WL_M"
+      Children:
+      - Name: Mode
+        Id: g=07a24cd99965658da93354c0a14e50da
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=9ae8f7c4f433128568ecd3ac7341a187
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=81f69cbab9d7ab49c860f75666eb6d14
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"C2 - BAJO NIVEL DE AGUA WARRICK"}
+  - Name: Severity
+    Id: g=0b35e01f1656cdf2424a00469903a799
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 600
+- Name: Falla Bomba 1
+  Id: g=be0d1068978db6b56ece080499c6221f
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=10cd39417d44d8116e73c59c42f9b009
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=e6512b20fac4d8a0a00885ddfd59166b
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=46d8f4075da52c023b265bb64a8f11fc
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/ModbusDriver3/ModbusStation1/Tags/VAR_MAPING/D_INPUT/F_BOMBA1_M"
+      Children:
+      - Name: Mode
+        Id: g=97b8133461fe48e3bb5742ab8b3de0fd
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=72467cb9ba11b88e45b450adc61fec80
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=cddebac3345b083e84ef68c5512c3f18
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"C2 - Falla VFD Bomba 1"}
+  - Name: Severity
+    Id: g=6383f258d7d54f2ef413a8eaa2ae0d59
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 600
+- Name: Falla Rotatoria
+  Id: g=2f5d5ae8f2e56f1068877a8c2b8b5ef8
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=cc43a9289edd49b7b3938a2c941bf477
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=5fbbb2d2f8402b628873cc85fa619cf4
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=cdf64446127d1dfda94d6647a792a15d
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/ModbusDriver3/ModbusStation1/Tags/VAR_MAPING/D_INPUT/F_VAL_ROT1_M"
+      Children:
+      - Name: Mode
+        Id: g=b852c1a8dc8706d8ceff809ec966ed4e
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=85b37631f2a22e59e52cd8495976dabe
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=e4b2819b5676f9991632a4fb88d7ec9f
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"C2 - Falla Rotatoria Multiciclon"}
+  - Name: Severity
+    Id: g=d3f974f55be13c53a3b60dd89729367b
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 600
+- Name: Falla aire secundario
+  Id: g=a4eef5d48386edef175b404883bcc799
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=a0ad545ac71298de2a350454a7ce0874
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=a25c7069f9960cb2520fe90cfd6e6165
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=75b64154d8973a9ddb042b7a0583749c
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/ModbusDriver3/ModbusStation1/Tags/VAR_MAPING/D_INPUT/F_AIRE_SEC_M"
+      Children:
+      - Name: Mode
+        Id: g=61a68085797e2e4d0df78122dff061b2
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=4a8ad5be86cd4b2cb62056e401815d4f
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=72f3b305484da61e14e5cecc8f5f2d98
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"C2 - Falla aire Secundario"}
+  - Name: Severity
+    Id: g=5333fa9738999fdf09761d98780256ab
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 600
+- Name: Falla VFD Tiro
+  Id: g=800217800592c981b871e6e887b754cf
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=d0224368990ab219fca03d9ba901c209
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=174ed446b0a1724544ffa57b60288866
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=ab23b938cee82e76f535ff24c251c7b1
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/ModbusDriver3/ModbusStation1/Tags/VAR_MAPING/D_INPUT/F_VV_TIRO_M"
+      Children:
+      - Name: Mode
+        Id: g=724f2fc71454afa729317f729f6cb7d8
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=2b38b5c92f0421a61b83538d97728586
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=07151e140b4e25c5fc4cc1ecc135e4d2
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"C2 - Falla VFD  Tiro Inducido"}
+  - Name: Severity
+    Id: g=679e84c033811267f6a4ff367e0f4899
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 600
+- Name: Falla Aire iny Fibra
+  Id: g=7841f9f49b10b73973e8a57a42593655
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=8fd4b56f3435188cb303e327fb045438
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=47a1b73e546e27dc9f250e3578e64cd6
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=1fc27b682d17af9d696d817d7fb48a3e
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/ModbusDriver3/ModbusStation1/Tags/VAR_MAPING/D_INPUT/F_INY_FIBRA_M"
+      Children:
+      - Name: Mode
+        Id: g=1d474b77e7ce28b682ace397d136fa28
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=41a3477d33c4c622801ed7b67f006755
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=997d6ce0d2d49c2a7eed6b7ab44ca8ae
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"C2 - Falla aire Inyeccion de Fibra"}
+  - Name: Severity
+    Id: g=2e8c401063ee8d394dd8d16985d86c59
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 600
+- Name: Falla Aire primario
+  Id: g=a85b39639cbea79f2b604b0d79d4a3bb
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=c4d5af5fa86e2b6238db093719eb148d
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=8ffbbf4dc708c352773748cd1f2a0015
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=34a558a6538e2d046ce98711df4a5021
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/ModbusDriver3/ModbusStation1/Tags/VAR_MAPING/D_INPUT/F_AIRE_PRI_M"
+      Children:
+      - Name: Mode
+        Id: g=629583e611f15e9c7289a08ccaad9cdc
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=b0775daf51fc7ee4ed91b5defcafc278
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=070bfb7a23a59b45c37f2d630540326c
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"C2 - Falla VFD Aire Primario"}
+  - Name: Severity
+    Id: g=d9a5d9142645a29bc9dca8e802c9c560
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 600
+- Name: Bajo nivel agua transmisor
+  Id: g=675ec619ea6e319939c915a3963f7e7d
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=a3563f865591d009cf7c67e0ee552cfc
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=3a58777bbed503c8953e3f3e7231d193
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=accc5568003f55069da7eceeeb22fc5e
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/ModbusDriver3/ModbusStation1/Tags/VAR_MAPING/PLC_VAR/NL_L"
+      Children:
+      - Name: Mode
+        Id: g=b4e207ff22bbd02dd7ca2135ff5c9d53
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=da7ddd8066d138538f683ef7316ae189
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=f2015ac781be5939ac070993aa393310
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"C2 - Bajo nivel agua transmisor"}
+  - Name: Severity
+    Id: g=cb69d3b08ea6ced0763a815f05753611
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 600
+- Name: Silencias Alarma
+  Id: g=95a62a97b953a2bd1ccfadd67d6d30a0
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=dfa60fa206f8181be8c05c2a931160d1
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=74dedd17fcfbd73a2a51aded7c443e51
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=9879bf6561b2db65ce6de7f894c190d5
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/ModbusDriver3/ModbusStation1/Tags/VAR_MAPING/D_INPUT/RESET_M"
+      Children:
+      - Name: Mode
+        Id: g=1b8398cb3d8a6895bbeffc5e0fba5dfc
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=ebe4d60fe251ee3c2583728d26ac6c0b
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=2489781018c3919f8d3d90d68437794d
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"C2 - Se ha Presionado Pulsador Silenciar Alarma"}
+- Name: Sinfin Alimentador de Fibra
+  Id: g=c57bcaffe18618ebf9014bdd8b6d03fc
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=6a28ed95a2d664f6352dece95f572306
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=fc37741a73ae4ce008e8fdfe06832410
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=3938f9828702356b9155be6854c05496
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/ModbusDriver3/ModbusStation1/Tags/VAR_MAPING/D_INPUT/M_A_S_FB_M"
+      Children:
+      - Name: Mode
+        Id: g=39489d9cb1d6385af7a46509166e8aad
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=fbe9bf331e65ebbdeee48a6bded4ac0e
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=49fc5c64d05831912de5ad816191c170
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"C2 - Sinfin Alimentacion de fibra en Automatico"}
+  - Name: Severity
+    Id: g=80625a13f2d4d68cd33a46af3bdf8278
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 300
+- Name: Alta Presión
+  Id: g=862e3657c9b923019e2a0cdb5c232244
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=d3bf87adef2e7c4c7e6ae4f39517bd11
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=bc38dcbf1cbaea618a8d5e773bf465df
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=48988b29e244921136647dce3757d19a
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/ModbusDriver3/ModbusStation1/Tags/VAR_MAPING/PLC_VAR/SEG_PRES_M"
+      Children:
+      - Name: Mode
+        Id: g=6bcc4ba061ee695e9a7204c312b5190e
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=296800da79eff1123b329fbddc072833
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=949da73f3f66a79ad6f33bf3e552a63c
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"C2 - FALLA ALTA PRESION POR TRANSMISOR"}
+  - Name: Severity
+    Id: g=7ce28057e7118152321fdd57ad0fe798
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 600
+- Name: Alta temperatura de vapor
+  Id: g=5f64ad42c7ad9513071ce5ecaad01d22
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=0c91ed31474beb0a44bc228340447ca6
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=3ea7d39762f70480d9a1c946ed2dff66
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=ef166dea6372d96c38f1e101ef11cfc1
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/ModbusDriver3/ModbusStation1/Tags/VAR_MAPING/PLC_VAR/TEMP_VAPOR_HH"
+      Children:
+      - Name: Mode
+        Id: g=4175eaa07889c2ceba468721af13f00f
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=f019755ec6085ae4eaf684e8464791c4
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=644a198139671b5573a54fb96b6f1910
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"C2 - Alta temperatura de vapor"}
+  - Name: Severity
+    Id: g=98418f36ffe17100ffb7b2e94c61bce9
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 600
+- Name: 'Bajo Nivel Agua '
+  Id: g=c3976e0b2367acf2f9b9b6ee0e387f9b
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=c992060748615e35bef43feccbe799a9
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=5c38fd356d12ae7f25d078f5377c53b9
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=37da1e86dfdacc97324d46b07e985415
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/ModbusDriver3/ModbusStation1/Tags/VAR_MAPING/PLC_VAR/NL_L"
+      Children:
+      - Name: Mode
+        Id: g=14aaf63922011be939a05317cccc2a09
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=65fab49e505ee99f5242982183044f24
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=5f295cdf4b2bf948a30d4aa5c6e0ffee
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"C2 - BAJO NIVEL DE AGUA TRANSMISOR"}
+  - Name: Severity
+    Id: g=cd943b22f1db042514197a5d7dee6fb3
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 600
+- Name: Alto Nivel Agua Transmisor
+  Id: g=87eaa169128c1a18b25808e7d2b724c8
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=6aef4b61f1c4f7d44d7bc0ed411a4753
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=40ad0516ad92599a9f88856ccf9655a5
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=b4c34c4624b933961929589cce4f942d
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/ModbusDriver3/ModbusStation1/Tags/VAR_MAPING/PLC_VAR/NL_H"
+      Children:
+      - Name: Mode
+        Id: g=9136182bf80030c3fe928e8c3189294a
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=0f5a244d5a462ef01582cf564d0931d9
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=2402730d0ff46743f6c432faa6d0579a
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"C2 - Alto nivel de agua por Transmisor"}
+  - Name: Severity
+    Id: g=d15cba1de890a59ca1a6c3e86483db7f
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 300
+- Name: Alta Temp Gases Pirotubo
+  Id: g=dcd13dabb1e2e9849bbdb7fab7a9e22d
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=535e1de4bd151ded004c0d6e580f6001
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=8b800a10a6aa2810fbb50be73e7fcc17
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=73f3b8ef06e7b5a9612fc6e1502803b1
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/ModbusDriver3/ModbusStation1/Tags/VAR_MAPING/PLC_VAR/T1_H"
+      Children:
+      - Name: Mode
+        Id: g=6c0af948fa6fd281afc89459ed515b71
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=27a14b65eb525d4cc04c51caf9b5a2b2
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=63f10e9c0f6a335ec9470b95670e0ca0
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"C2 - Alta temperatura de gases Pirotubo"}
+  - Name: Severity
+    Id: g=1c4495b035d3499a4e26e04812565b8d
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 600
+- Name: Baja Temp Gases Pirotubo
+  Id: g=0e03ebc2de1eca02c172dd1b9691adcd
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=ee0a8d7555a0fd9ab366df238472d869
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=7c9bf9d57b2caefe4726abcba80b9442
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=3fdc0e51aa067b0e72142e17e8ed646d
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/ModbusDriver3/ModbusStation1/Tags/VAR_MAPING/PLC_VAR/T1_L"
+      Children:
+      - Name: Mode
+        Id: g=d24b7ffb6eee8b8dcdbd147de4a4ea53
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=e2a466ed4521794b1455edb1cb69f956
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=cb39a6803ac3dc7bfb444d80e0f2121b
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"C2 - Baja Temperatura de Gases Pirotubo"}
+  - Name: Severity
+    Id: g=8be1a3152a3fb1c31b5823c7d38032c8
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 300
+- Name: Posicion Damper Cerrado
+  Id: g=9771b37fa009a188c97ae43f379ad8f7
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=befbbf2cf52bd58b59b6a22dfa673e90
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=03089d44743138c25b5e39ddbd26ba32
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=60855c38ba1d3e5b737f5272ae409ff2
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/ModbusDriver3/ModbusStation1/Tags/VAR_MAPING/PLC_VAR/PD_L"
+      Children:
+      - Name: Mode
+        Id: g=dfc284f808b7276cec8d56bd58e6b167
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=698061289c895bbe40a0577327b9e416
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=45afe23f2b070a57a7297590abaa610d
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"C2 - Posicion Damper Cerrado"}
+  - Name: Severity
+    Id: g=6e99014eecea4e7be325d1cbd285cd6d
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 300
+- Name: Alta Temp Hogar
+  Id: g=c25b2b80dfd312a53a457923bce72f1c
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=25d1ebecea363024348ffdd17c3c2741
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=61ba2abdf2dab17b164cc6453c2dd8d5
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=f481baa3c50ae981c0d0967dac9889e2
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/ModbusDriver3/ModbusStation1/Tags/VAR_MAPING/PLC_VAR/T2_H"
+      Children:
+      - Name: Mode
+        Id: g=1cebd5f4672df929eba480ed80a29e33
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=e33e285f51cd1fa93b68e42871f6064f
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=86a8c76b85fcd2d7c93fd5220085330a
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"C2 - Alta Temperatura Hogar"}
+  - Name: Severity
+    Id: g=814cbfd2085e4d7c6a4d05e04781c747
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 300
+- Name: Baja Temp Hogar
+  Id: g=ca048dbbbd04adc3ae4f84731f369fb1
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=b4fbfe0a11a643ed9afbf98770a62968
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=2b2acd564e5d6f83907363f45f4c752f
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=ea84e6007d495107d82e9d648cfffa1d
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/ModbusDriver3/ModbusStation1/Tags/VAR_MAPING/PLC_VAR/T2_L"
+      Children:
+      - Name: Mode
+        Id: g=8bdc2f0bf272ed9e99b070b21033b5a1
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=6349f4d193d4e18c8674f523a6be3589
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=3573cd902e8e2dffc8a2fd141875f047
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"C2 - Baja Temperatura Hogar"}
+  - Name: Severity
+    Id: g=785404244287a57ac58ebc35edbb54d5
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 300
+- Name: Alta Temp Vapor
+  Id: g=b3d527865ea71f959a79b65867d78f14
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=59f3f427a8e6debe66fdfb0cd76a7273
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=2d87be77dc3e815fae57d95b0147d762
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=629121b105b85ecb42a18e0a53f3fb3e
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/ModbusDriver3/ModbusStation1/Tags/VAR_MAPING/PLC_VAR/T3_H"
+      Children:
+      - Name: Mode
+        Id: g=5176c93c76202ba4272fc7bf1c3fa9bb
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=82879eb359423dc22156dde8eecede1f
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=870eb8812f52318ba7b59e27bba8ee0c
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"C2 - ALATA TEMPERATURA DE VAPOR"}
+  - Name: Severity
+    Id: g=caa6a10741bf0c68eece11e32aabb774
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 600
+- Name: Baja Temp Vapor
+  Id: g=023d99583e76d7f8c27fd6a7cc2cd81a
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=0fe5c2769afb02ecda61d45513ae5763
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=448a1a0bb2e6fa2dedc3a208552f0a84
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=293a74bbf57ab3eaedee06f13731e1dd
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/ModbusDriver3/ModbusStation1/Tags/VAR_MAPING/PLC_VAR/T3_L"
+      Children:
+      - Name: Mode
+        Id: g=a85626dec8906cd0ca55861d34294cd5
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=6bca4362ea6a3c9926154b431d619dc7
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=4b216cd8d907b711667faf334f3207e9
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"C2 - Baja Temperatura Vapor"}
+  - Name: Severity
+    Id: g=c1af240ed274c4579f1a54ed3be271c2
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 300
+- Name: Alta Temp Entrada Agua Economizador
+  Id: g=0d7803106629ce0a41b9bbb763128e1a
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=ee2f35e70808f877e9b28be378d5af24
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=d69b54587469f21c614812ae96ff35af
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=10daf13ca582247289f695e9a5035a1b
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/ModbusDriver3/ModbusStation1/Tags/VAR_MAPING/PLC_VAR/T4_H"
+      Children:
+      - Name: Mode
+        Id: g=f10231b797141323e0bf7a9892378b55
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=a4d9ccaa70f213d7d64dfbcc718eb228
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=83446ab3da911e91d920f7df1f1d1cfb
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"C2 - Alta temperatura Entrada de Agua Economizador"}
+  - Name: Severity
+    Id: g=3a955a7d49727e40fb047762849de621
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 300
+- Name: Baja Temp Entrada Agua Economizador
+  Id: g=087ea969cb7e58edf40aa69c109079b0
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=362afd569bb5d28e274f81425201f891
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=d30d9ca5cc5ece8c446959d3d6640473
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=a1dad947b0cc0fd1468d5ce2c7c4c1ba
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../CommDrivers/ModbusDriver3/ModbusStation1/Tags/VAR_MAPING/PLC_VAR/T4_L"
+      Children:
+      - Name: Mode
+        Id: g=fd57f7ea270bb7c1b0dab0b2d43a7cb6
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=70d4cbc8b65b5c9a2427ffbcc9d57e15
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=0c63f43464893861e62d719d85178ddc
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"C2 - BAJA TEMPERATURA ENTRADA DE AGUA ECONOMIZADOR"}
+  - Name: Severity
+    Id: g=a6030f215f4665a0a7464a2c5682527e
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 600

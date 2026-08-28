@@ -1,0 +1,15 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- File: Esterilizador_1/Esterilizador_1.yaml
+- File: Esterilizador_2/Esterilizador_2.yaml
+- File: Esterilizador_3/Esterilizador_3.yaml
+- File: Generales_modelo/Generales_modelo.yaml
+- File: Esterilizador_4/Esterilizador_4.yaml
+- File: VarPieChart/VarPieChart.yaml
+- File: VarDashboard/VarDashboard.yaml
+- File: Tridecanter_1(601)/Tridecanter_1(601).yaml
+- File: Tridecanter_2(558)/Tridecanter_2(558).yaml
+- File: DataLogger5/DataLogger5.yaml
+- File: DataLogger6/DataLogger6.yaml
+- File: Calderas/Calderas.yaml

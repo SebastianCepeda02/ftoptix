@@ -1,0 +1,3809 @@
+Name: Tags
+Type: FolderType
+Children:
+- Name: PLC_1
+  Type: TagStructure
+  DataType: Structure
+  Value: 
+   {
+    "Type": 22,
+    "Body": {
+     "TypeId": {
+      "IdType": 0,
+      "Id": 0,
+      "Namespace": -1
+     },
+     "Body":    {}
+    }
+   }
+  Children:
+  - Name: Bloque de datos_contador
+    Type: TagStructure
+    DataType: Structure
+    Value: 
+     {
+      "Type": 22,
+      "Body": {
+       "TypeId": {
+        "IdType": 0,
+        "Id": 0,
+        "Namespace": -1
+       },
+       "Body":    {}
+      }
+     }
+    Children:
+    - Name: segundos
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.Bloque de datos_contador.segundos"
+    - Name: minutos
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.Bloque de datos_contador.minutos"
+  - Name: Bloque de datos_contador3
+    Type: TagStructure
+    DataType: Structure
+    Value: 
+     {
+      "Type": 22,
+      "Body": {
+       "TypeId": {
+        "IdType": 0,
+        "Id": 0,
+        "Namespace": -1
+       },
+       "Body":    {}
+      }
+     }
+    Children:
+    - Name: segundos3
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.Bloque de datos_contador3.segundos3"
+    - Name: minutos3
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.Bloque de datos_contador3.minutos3"
+  - Name: Bloque de datos_contador2
+    Type: TagStructure
+    DataType: Structure
+    Value: 
+     {
+      "Type": 22,
+      "Body": {
+       "TypeId": {
+        "IdType": 0,
+        "Id": 0,
+        "Namespace": -1
+       },
+       "Body":    {}
+      }
+     }
+    Children:
+    - Name: segundos2
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.Bloque de datos_contador2.segundos2"
+    - Name: minutos2
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Blocks.Bloque de datos_contador2.minutos2"
+  - Name: Tabla de variables estándar
+    Type: TagStructure
+    DataType: Structure
+    Value: 
+     {
+      "Type": 22,
+      "Body": {
+       "TypeId": {
+        "IdType": 0,
+        "Id": 0,
+        "Namespace": -1
+       },
+       "Body":    {}
+      }
+     }
+    Children:
+    - Name: SENSOR_RACERA1_ABIERTA_S14
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_RACERA1_ABIERTA_S14"
+    - Name: SENSOR_RACERA1_CERRADA_S13
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_RACERA1_CERRADA_S13"
+    - Name: SENSOR_TELESCO1_EXTENDIDA_S11
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_TELESCO1_EXTENDIDA_S11"
+    - Name: SENSOR_TELESCO1_RETRAIDA_S12
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_TELESCO1_RETRAIDA_S12"
+    - Name: SENSOR_SEGURO1_ABIERTO_S8
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_SEGURO1_ABIERTO_S8"
+    - Name: SENSOR_SEGURO1_CERRADO_S9
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_SEGURO1_CERRADO_S9"
+    - Name: SENSOR_TAPA1_CERRADA_S7
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_TAPA1_CERRADA_S7"
+    - Name: SENSOR_TAPA1_ABIERTA_S6
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_TAPA1_ABIERTA_S6"
+    - Name: SENSOR_VALVULA_VENTEO_TAPA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_VALVULA_VENTEO_TAPA1"
+    - Name: SENSOR_SEGURO_TAPA_CERRADO_DESCARGA1_S4
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_SEGURO_TAPA_CERRADO_DESCARGA1_S4"
+    - Name: SENSOR_SEGURO_TAPA_ABIERTO_DESCRAGA1_S3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_SEGURO_TAPA_ABIERTO_DESCRAGA1_S3"
+    - Name: SENSOR_TAPA_DESCARGA1_CERRADA_S2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_TAPA_DESCARGA1_CERRADA_S2"
+    - Name: SENSOR_TAPA_DESCARGA1_ABIERTA_S1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_TAPA_DESCARGA1_ABIERTA_S1"
+    - Name: SENSOR_VALVULA_VENTEO_DESCARGA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_VALVULA_VENTEO_DESCARGA1"
+    - Name: PRESION_ESTERILIZADOR1
+      Type: S7TiaProfinetTag
+      DataType: Int16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PRESION_ESTERILIZADOR1"
+    - Name: SENSOR_RACERA2_ABIERTA
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_RACERA2_ABIERTA"
+    - Name: SENSOR_RACERA2_CERRADA
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_RACERA2_CERRADA"
+    - Name: SENSOR_VALVULA_VENTEO_TAPA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_VALVULA_VENTEO_TAPA2"
+    - Name: SENSOR_TELESCO2_ABIERTA_S25
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_TELESCO2_ABIERTA_S25"
+    - Name: SENSOR_TELESCO2_CERRADA_S26
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_TELESCO2_CERRADA_S26"
+    - Name: SENSOR_SEGURO2_ABIERTO_S22
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_SEGURO2_ABIERTO_S22"
+    - Name: SENSOR_SEGURO2_CERRADO_S23
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_SEGURO2_CERRADO_S23"
+    - Name: SENSOR_TAPA2_ABIERTA_S20
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_TAPA2_ABIERTA_S20"
+    - Name: SENSOR_TAPA2_CERRADA_S21
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_TAPA2_CERRADA_S21"
+    - Name: SENSOR_SEGURO_TAPA_DESCARGA2_CERRADO_S17
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_SEGURO_TAPA_DESCARGA2_CERRADO_S17"
+    - Name: SENSOR_SEGURO_TAPA_DESCARGA2_ABIERTO_S18
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_SEGURO_TAPA_DESCARGA2_ABIERTO_S18"
+    - Name: SENSOR_VALVULA_VENTEO_DESCARGA2_S19
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_VALVULA_VENTEO_DESCARGA2_S19"
+    - Name: SENSOR_TAPA_DESCARGA2_ABIERTA_S15
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_TAPA_DESCARGA2_ABIERTA_S15"
+    - Name: SENSOR_TAPA_DESCARGA2_CERRADO_S16
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_TAPA_DESCARGA2_CERRADO_S16"
+    - Name: PRESION_ESTERILIZADOR2
+      Type: S7TiaProfinetTag
+      DataType: Int16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PRESION_ESTERILIZADOR2"
+    - Name: SENSOR_VALVULA_VENTEO_TAPA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_VALVULA_VENTEO_TAPA3"
+    - Name: SENSOR_RACERA3_ABIERTA_S42
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_RACERA3_ABIERTA_S42"
+    - Name: SENSOR_RACERA3_CERRADA_S41
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_RACERA3_CERRADA_S41"
+    - Name: SENSOR_TELESCO3_EXTENDIDA_S39
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_TELESCO3_EXTENDIDA_S39"
+    - Name: SENSOR_TELESCO3_RETRAIDO_S40
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_TELESCO3_RETRAIDO_S40"
+    - Name: SENSOR_SEGURO3_ABIERTO_S36
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_SEGURO3_ABIERTO_S36"
+    - Name: SENSOR_SEGURO3_CERRADO_S37
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_SEGURO3_CERRADO_S37"
+    - Name: SENSOR_TAPA3_ABIERTA_S34
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_TAPA3_ABIERTA_S34"
+    - Name: SENSOR_TAPA3_CERRADA_S35
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_TAPA3_CERRADA_S35"
+    - Name: SENSOR_SEGURO3_TAPA_DESCARGA_ABIERTO_S31
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_SEGURO3_TAPA_DESCARGA_ABIERTO_S31"
+    - Name: SENSOR_SEGURO3_TAPA_DESCARGA_CERRADO_S32
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_SEGURO3_TAPA_DESCARGA_CERRADO_S32"
+    - Name: SENSOR_VALVULA_VENTEO_DESCARGA3_S33
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_VALVULA_VENTEO_DESCARGA3_S33"
+    - Name: SENSOR_TAPA_DESCARGA3_ABIERTA_S29
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_TAPA_DESCARGA3_ABIERTA_S29"
+    - Name: SENSOR_TAPA_DESCARGA3_CERRADA_S30
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SENSOR_TAPA_DESCARGA3_CERRADA_S30"
+    - Name: SEÑAL_PRESION3
+      Type: S7TiaProfinetTag
+      DataType: Int16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SEÑAL_PRESION3"
+    - Name: Tag_11
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.Tag_11"
+    - Name: BOMBA_HIDRAULICA_M006
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.BOMBA_HIDRAULICA_M006"
+    - Name: BOMBA_HIDRAULICA_M007
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.BOMBA_HIDRAULICA_M007"
+    - Name: MOTOR_SINFIN1_RUN
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MOTOR_SINFIN1_RUN"
+    - Name: MOTOR_SINFIN2_RUN
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MOTOR_SINFIN2_RUN"
+    - Name: MOTOR_SINFIN3_RUN
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MOTOR_SINFIN3_RUN"
+    - Name: AIRE_COMPRIMIDO
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.AIRE_COMPRIMIDO"
+    - Name: M006_EVP1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.M006_EVP1"
+    - Name: EV11_ABRE_RACERA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV11_ABRE_RACERA1"
+    - Name: EV12_CIERRA_RACERA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV12_CIERRA_RACERA1"
+    - Name: EV9_EXTENDER_TELESCOPICA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV9_EXTENDER_TELESCOPICA1"
+    - Name: EV10_RETRAER_TELESCOPICA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV10_RETRAER_TELESCOPICA1"
+    - Name: EV7_ABRIR_SEGURO1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV7_ABRIR_SEGURO1"
+    - Name: EV8_CERRAR_SEGURO1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV8_CERRAR_SEGURO1"
+    - Name: EV5_ABRIR_TAPA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV5_ABRIR_TAPA1"
+    - Name: EV6_CERRAR_TAPA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV6_CERRAR_TAPA1"
+    - Name: M007_EVP2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.M007_EVP2"
+    - Name: ABRIR_SEGURO_TAPA_DESCARGA1_EV3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.ABRIR_SEGURO_TAPA_DESCARGA1_EV3"
+    - Name: CERRAR_SEGURO_TAPA_DESCARGA1_EV4
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.CERRAR_SEGURO_TAPA_DESCARGA1_EV4"
+    - Name: ABRIR_TAPA_DESCARGA1_EV1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.ABRIR_TAPA_DESCARGA1_EV1"
+    - Name: CERRAR_TAPA_DESCARGA1_EV2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.CERRAR_TAPA_DESCARGA1_EV2"
+    - Name: VALVULA_VAPOR_PPAL1_EV17
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_VAPOR_PPAL1_EV17"
+    - Name: VALVULA_VAPOR_BYPASS1_EV18
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_VAPOR_BYPASS1_EV18"
+    - Name: VALVULA_CONDENSADO_PPAL1_EV13
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_CONDENSADO_PPAL1_EV13"
+    - Name: VALVULA_CONDENSADO_BYPASS_EV14
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_CONDENSADO_BYPASS_EV14"
+    - Name: VALVULA_DESAIREACION_PPAL1_EV15
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_DESAIREACION_PPAL1_EV15"
+    - Name: VALVULA_DESAIREACION_BYPASS1_EV16
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_DESAIREACION_BYPASS1_EV16"
+    - Name: EV29_VALVULA_ABRIR_RACERA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV29_VALVULA_ABRIR_RACERA2"
+    - Name: EV30_VALVULA_CERRAR_RACERA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV30_VALVULA_CERRAR_RACERA2"
+    - Name: EV27_VALVULA_EXTENDER_TELESCOPICO2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV27_VALVULA_EXTENDER_TELESCOPICO2"
+    - Name: EV28_VALVULA_RETRAERER_TELESCOPICO2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV28_VALVULA_RETRAERER_TELESCOPICO2"
+    - Name: EV25_VALVULA_ABRIR_SEGURO2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV25_VALVULA_ABRIR_SEGURO2"
+    - Name: EV26_VALVULA_CERRAR_SEGURO2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV26_VALVULA_CERRAR_SEGURO2"
+    - Name: EV23_VALVULA_ABRIR_TAPA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV23_VALVULA_ABRIR_TAPA2"
+    - Name: EV24_VALVULA_CERRAR_TAPA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV24_VALVULA_CERRAR_TAPA2"
+    - Name: EV21_VALVULA_ABRIR_SEGURO_DESCARGA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV21_VALVULA_ABRIR_SEGURO_DESCARGA2"
+    - Name: EV22_VALVULA_CERRAR_SEGURO_DESCARGA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV22_VALVULA_CERRAR_SEGURO_DESCARGA2"
+    - Name: EV19_VALVULA_ABRIR_TAPA_DESCARGA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV19_VALVULA_ABRIR_TAPA_DESCARGA2"
+    - Name: EV20_VALVULA_CERRAR_TAPA_DESCARGA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV20_VALVULA_CERRAR_TAPA_DESCARGA2"
+    - Name: EV35_VALVULA_VAPOR_PPAL2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV35_VALVULA_VAPOR_PPAL2"
+    - Name: EV36_VALVULA_VAPOR_BYPASS2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV36_VALVULA_VAPOR_BYPASS2"
+    - Name: EV33_VALVULA_DESAIREACION_PPAL2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV33_VALVULA_DESAIREACION_PPAL2"
+    - Name: EV34_VALVULA_DESAIREACION_BYPASS2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV34_VALVULA_DESAIREACION_BYPASS2"
+    - Name: EV31_VALVULA_CONDESADOS_PPAL2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV31_VALVULA_CONDESADOS_PPAL2"
+    - Name: EV32_VALVULA_CONDENSADOS_BYPASS2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV32_VALVULA_CONDENSADOS_BYPASS2"
+    - Name: EV47_VALVULA_ABRIR_RACERA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV47_VALVULA_ABRIR_RACERA3"
+    - Name: EV48_VALVULA_CERRAR_RACERA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV48_VALVULA_CERRAR_RACERA3"
+    - Name: EV45_EXTENDER_TELESCO3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV45_EXTENDER_TELESCO3"
+    - Name: EV46_RETRAER_TELESCO3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV46_RETRAER_TELESCO3"
+    - Name: EV43_ABRIR_SEGURO3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV43_ABRIR_SEGURO3"
+    - Name: EV44_CERRAR_SEGURO3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV44_CERRAR_SEGURO3"
+    - Name: EV41_VALVULA_ABRIR_TAPA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV41_VALVULA_ABRIR_TAPA3"
+    - Name: EV42_VALVULA_CERRAR_TAPA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV42_VALVULA_CERRAR_TAPA3"
+    - Name: 'RUN_REDLER #3'
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.RUN_REDLER #3"
+    - Name: 'STOP_REDLER#3'
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.STOP_REDLER#3"
+    - Name: 'RUN_REDLER #2'
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.RUN_REDLER #2"
+    - Name: 'STOP_REDLER#2'
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.STOP_REDLER#2"
+    - Name: 'RUN_REDLER #1A'
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.RUN_REDLER #1A"
+    - Name: 'STOP_REDLER#1A'
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.STOP_REDLER#1A"
+    - Name: RUN_FRACTURADOR
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.RUN_FRACTURADOR"
+    - Name: STOP_FRACTURADOR
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.STOP_FRACTURADOR"
+    - Name: 'RUN_REDLER#1'
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.RUN_REDLER#1"
+    - Name: 'STOP_REDLER#1'
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.STOP_REDLER#1"
+    - Name: SIRENA1_REDLER_RUN
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SIRENA1_REDLER_RUN"
+    - Name: MOTOR_SINFIN1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MOTOR_SINFIN1"
+    - Name: EV38_VALVULA_CERRAR_TAPA_DESCARGA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV38_VALVULA_CERRAR_TAPA_DESCARGA3"
+    - Name: EV37_VALVULA_ABRIR_TAPA_DESCARGA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV37_VALVULA_ABRIR_TAPA_DESCARGA3"
+    - Name: EV40_VALVULA_CERRAR_SEGURO_DESCARGA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV40_VALVULA_CERRAR_SEGURO_DESCARGA3"
+    - Name: EV39_VALVULA_ABRIR_SEGURO_DESCARGA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV39_VALVULA_ABRIR_SEGURO_DESCARGA3"
+    - Name: EV53_VALVULA_VAPOR_PPAL3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV53_VALVULA_VAPOR_PPAL3"
+    - Name: EV54_VALVULA_VAPOR_BYPASS3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV54_VALVULA_VAPOR_BYPASS3"
+    - Name: EV51_VALVULA_DESAIREACION_PPAL3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV51_VALVULA_DESAIREACION_PPAL3"
+    - Name: EV52_VALVULA_DESAIREACION_BYPASS3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV52_VALVULA_DESAIREACION_BYPASS3"
+    - Name: EV49_VALVULA_CONDENSADOS_PPAL3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV49_VALVULA_CONDENSADOS_PPAL3"
+    - Name: EV50_VALVULA_CONDENSADOS_BYPASS3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EV50_VALVULA_CONDENSADOS_BYPASS3"
+    - Name: MOTOR_SINFIN3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MOTOR_SINFIN3"
+    - Name: MOTOR_SINFIN2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MOTOR_SINFIN2"
+    - Name: Tag_17
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.Tag_17"
+    - Name: BALIZA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.BALIZA1"
+    - Name: BALIZA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.BALIZA2"
+    - Name: BALIZA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.BALIZA3"
+    - Name: MM_ABRIR_RACERA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_RACERA1"
+    - Name: ABRIR_RACERA_1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.ABRIR_RACERA_1"
+    - Name: MM_CERRAR_RACERA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_RACERA1"
+    - Name: CERRAR_RACERA_1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.CERRAR_RACERA_1"
+    - Name: MM_EXTENDER_TELESCO1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_EXTENDER_TELESCO1"
+    - Name: EXTENDER_TELESCO1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EXTENDER_TELESCO1"
+    - Name: MM_RETRAER_TELESCO1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_RETRAER_TELESCO1"
+    - Name: RETRAER_TELESCO1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.RETRAER_TELESCO1"
+    - Name: MM_ABRIR_SEGURO1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_SEGURO1"
+    - Name: ABRIR_SEGURO1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.ABRIR_SEGURO1"
+    - Name: MM_CERRAR_SEGURO1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_SEGURO1"
+    - Name: CERRAR_SEGURO1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.CERRAR_SEGURO1"
+    - Name: MM_ABRIR_TAPA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_TAPA1"
+    - Name: ABRIR_TAPA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.ABRIR_TAPA1"
+    - Name: MM_CERRAR_TAPA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_TAPA1"
+    - Name: CERRAR_TAPA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.CERRAR_TAPA1"
+    - Name: MM_ABRIR_SEGURO_TAPA_DESCARGA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_SEGURO_TAPA_DESCARGA1"
+    - Name: ABRIR_SEGURO_TAPA_DESCARGA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.ABRIR_SEGURO_TAPA_DESCARGA1"
+    - Name: MM_CERRAR_SEGURO_TAPA_DESCARGA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_SEGURO_TAPA_DESCARGA1"
+    - Name: CERRAR_SEGURO_TAPA_DESCARGA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.CERRAR_SEGURO_TAPA_DESCARGA1"
+    - Name: MM_ABRIR_TAPA_DESCARGA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_TAPA_DESCARGA1"
+    - Name: ABRIR_TAPA_DESCARGA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.ABRIR_TAPA_DESCARGA1"
+    - Name: MM_CERRAR_TAPA_DESCARGA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_TAPA_DESCARGA1"
+    - Name: CERRAR_TAPA_DESCARGA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.CERRAR_TAPA_DESCARGA1"
+    - Name: MM_ACTIVAR_VALVULA_VAPOR_PPAL1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ACTIVAR_VALVULA_VAPOR_PPAL1"
+    - Name: MM_CERRAR_VALVULA_VAPOR_PPAL1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_VALVULA_VAPOR_PPAL1"
+    - Name: VALVULA_VAPOR_PPAL1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_VAPOR_PPAL1"
+    - Name: MM_ACTIVAR_VALVULA_VAPOR_BYPASS1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ACTIVAR_VALVULA_VAPOR_BYPASS1"
+    - Name: MM_CERRAR_VALVULA_VAPOR_BYPASS1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_VALVULA_VAPOR_BYPASS1"
+    - Name: VALVULA_VAPOR_BYPASS1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_VAPOR_BYPASS1"
+    - Name: SEÑAL_NORMALIZADA_PRESION1
+      Type: S7TiaProfinetTag
+      DataType: Float
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SEÑAL_NORMALIZADA_PRESION1"
+    - Name: SEÑAL_ESCALADA_PRESION1
+      Type: S7TiaProfinetTag
+      DataType: Float
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SEÑAL_ESCALADA_PRESION1"
+      - Name: ArrayUpdateMode
+        Type: BaseDataVariableType
+        DataType: TagArrayUpdateMode
+    - Name: RESET
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.RESET"
+    - Name: MM_ABRIR_VALVULA_DESAIREACION_PPAL1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_VALVULA_DESAIREACION_PPAL1"
+    - Name: MM_CERRAR_VALVULA_DESAIREACION_PPAL1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_VALVULA_DESAIREACION_PPAL1"
+    - Name: VALVULA_DESAIREACION_PPAL1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_DESAIREACION_PPAL1"
+    - Name: MM_ABRIR_VALVULA_DESAIREACION_BYPASS1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_VALVULA_DESAIREACION_BYPASS1"
+    - Name: MM_CERRAR_VALVULA_DESAIREACION_BYPASS1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_VALVULA_DESAIREACION_BYPASS1"
+    - Name: VALVULA_DESAIREACION_BYPASS1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_DESAIREACION_BYPASS1"
+    - Name: MM_ABRIR_VALVULA_CONDENSADO_PPAL1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_VALVULA_CONDENSADO_PPAL1"
+    - Name: MM_CERRAR_VALVULA_CONDENSADO_PPAL1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_VALVULA_CONDENSADO_PPAL1"
+    - Name: VALVULA_CONDENSADO_PPAL1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_CONDENSADO_PPAL1"
+    - Name: MM_ABRIR_VALVULA_CONDENSADO_BYPASS1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_VALVULA_CONDENSADO_BYPASS1"
+    - Name: MM_CERRAR_VALVULA_CONDENSADO_BYPASS1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_VALVULA_CONDENSADO_BYPASS1"
+    - Name: VALVULA_CONDENSADO_BYPASS1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_CONDENSADO_BYPASS1"
+    - Name: MM_ABRIR_RACERA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_RACERA2"
+    - Name: ABRIR_RACERA_2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.ABRIR_RACERA_2"
+    - Name: MM_CERRAR_RACERA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_RACERA2"
+    - Name: CERRAR_RACERA_2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.CERRAR_RACERA_2"
+    - Name: MM_EXTENDER_TELESCOPICO2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_EXTENDER_TELESCOPICO2"
+    - Name: EXTENDER_TELESCOPICO2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EXTENDER_TELESCOPICO2"
+    - Name: MM_RETRAER_TELESCOPICO2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_RETRAER_TELESCOPICO2"
+    - Name: RETRAER_TELESCOPICO2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.RETRAER_TELESCOPICO2"
+    - Name: MM_ABRIR_SEGURO2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_SEGURO2"
+    - Name: ABRIR_SEGURO2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.ABRIR_SEGURO2"
+    - Name: MM_CERRAR_SEGURO2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_SEGURO2"
+    - Name: CERRAR_SEGURO_2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.CERRAR_SEGURO_2"
+    - Name: HABILITAR_INYECCION_VAPOR
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.HABILITAR_INYECCION_VAPOR"
+    - Name: MM_ABRIR_TAPA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_TAPA2"
+    - Name: ABRIR_TAPA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.ABRIR_TAPA2"
+    - Name: MM_CERRAR_TAPA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_TAPA2"
+    - Name: CERRAR_TAPA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.CERRAR_TAPA2"
+    - Name: MM_ABRIR_SEGURO_TAPA_DESCARGA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_SEGURO_TAPA_DESCARGA2"
+    - Name: ABRIR_SEGURO_TAPA_DESCARGA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.ABRIR_SEGURO_TAPA_DESCARGA2"
+    - Name: MM_CERRAR_SEGURO_TAPA_DESCARGA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_SEGURO_TAPA_DESCARGA2"
+    - Name: CERRAR_SEGURO_TAPA_DESCARGA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.CERRAR_SEGURO_TAPA_DESCARGA2"
+    - Name: MM_ABRIR_TAPA_DESCARGA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_TAPA_DESCARGA2"
+    - Name: ABRIR_TAPA_DESCARGA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.ABRIR_TAPA_DESCARGA2"
+    - Name: MM_CERRAR_TAPA_DESCARGA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_TAPA_DESCARGA2"
+    - Name: CERRAR_TAPA_DESCARGA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.CERRAR_TAPA_DESCARGA2"
+    - Name: MM_ACTIVAR_VALVULA_VAPOR_PPAL2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ACTIVAR_VALVULA_VAPOR_PPAL2"
+    - Name: VALVULA_VAPOR_PPAL2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_VAPOR_PPAL2"
+    - Name: MM_ACTIVAR_VALVULA_VAPOR_BYPASS2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ACTIVAR_VALVULA_VAPOR_BYPASS2"
+    - Name: VALVULA_VAPOR_BYPASS2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_VAPOR_BYPASS2"
+    - Name: MM_CERRAR_VALVULA_VAPOR_PPAL2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_VALVULA_VAPOR_PPAL2"
+    - Name: MM_CERRAR_VALVULA_VAPOR_BYPASS2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_VALVULA_VAPOR_BYPASS2"
+    - Name: MM_ACTIVAR_VALVULA_DESAIREACION_PPAL2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ACTIVAR_VALVULA_DESAIREACION_PPAL2"
+    - Name: MM_CERRAR_VALVULA_DESAIREACION_PPAL2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_VALVULA_DESAIREACION_PPAL2"
+    - Name: VALVULA_DESAIREACION_PPAL2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_DESAIREACION_PPAL2"
+    - Name: MM_ACTIVAR_VALVULA_DESAIREACION_BYPASS2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ACTIVAR_VALVULA_DESAIREACION_BYPASS2"
+    - Name: MM_CERRAR_VALVULA_DESAIREACION_BYPASS2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_VALVULA_DESAIREACION_BYPASS2"
+    - Name: VALVULA_DESAIREACION_BYPASS2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_DESAIREACION_BYPASS2"
+    - Name: MM_ACTIVAR_VALVULA_CONDENSADO_PPAL2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ACTIVAR_VALVULA_CONDENSADO_PPAL2"
+    - Name: MM_CERRAR_VALVULA_CONDENSADO_PPAL2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_VALVULA_CONDENSADO_PPAL2"
+    - Name: VALVULA_CONDENSADO_PPAL2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_CONDENSADO_PPAL2"
+    - Name: MM_ACTIVAR_VALVULA_CONDENSADO_BYPASS2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ACTIVAR_VALVULA_CONDENSADO_BYPASS2"
+    - Name: MM_CERRAR_VALVULA_CONDENSADO_BYPASS2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_VALVULA_CONDENSADO_BYPASS2"
+    - Name: VALVULA_CONDENSADO_BYPASS2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_CONDENSADO_BYPASS2"
+    - Name: HABILITAR_INYECCION_VAPOR2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.HABILITAR_INYECCION_VAPOR2"
+    - Name: SEÑAL_NORMALIZADA_PRESION2
+      Type: S7TiaProfinetTag
+      DataType: Float
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SEÑAL_NORMALIZADA_PRESION2"
+    - Name: SEÑAL_ESCALADA_PRESION2
+      Type: S7TiaProfinetTag
+      DataType: Float
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SEÑAL_ESCALADA_PRESION2"
+    - Name: MM_ABRIR_RACERA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_RACERA3"
+    - Name: ABRIR_RACERA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.ABRIR_RACERA3"
+    - Name: MM_CERRAR_RACERA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_RACERA3"
+    - Name: CERRAR_RACERA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.CERRAR_RACERA3"
+    - Name: MM_EXTENDER_TELECO3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_EXTENDER_TELECO3"
+    - Name: EXTENDER_TELESCOPICA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.EXTENDER_TELESCOPICA3"
+    - Name: MM_RETRAER_TELECO3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_RETRAER_TELECO3"
+    - Name: RETRAER_TELESCOPICO3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.RETRAER_TELESCOPICO3"
+    - Name: MM_ABRIR_SEGURO3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_SEGURO3"
+    - Name: ABRIR_SEGURO3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.ABRIR_SEGURO3"
+    - Name: MM_CERRAR_SEGURO3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_SEGURO3"
+    - Name: CERRAR_SEGURO3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.CERRAR_SEGURO3"
+    - Name: MM_ABRIR_TAPA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_TAPA3"
+    - Name: ABRIR_TAPA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.ABRIR_TAPA3"
+    - Name: MM_CERRAR_TAPA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_TAPA3"
+    - Name: CERRAR_TAPA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.CERRAR_TAPA3"
+    - Name: RESET 2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.RESET 2"
+    - Name: RESET 3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.RESET 3"
+    - Name: MM_ABRIR_SEGURO_TAPA_DESCARGA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_SEGURO_TAPA_DESCARGA3"
+    - Name: ABRIR_SEGURO_TAPA_DESCARGA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.ABRIR_SEGURO_TAPA_DESCARGA3"
+    - Name: MM_CERRAR_SEGURO_TAPA_DESCARGA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_SEGURO_TAPA_DESCARGA3"
+    - Name: CERRAR_SEGURO_TAPA_DESCARGA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.CERRAR_SEGURO_TAPA_DESCARGA3"
+    - Name: 'ARRANCAR_REDLER#3'
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.ARRANCAR_REDLER#3"
+    - Name: 'PARAR_REDLER#3'
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PARAR_REDLER#3"
+    - Name: 'ARRANCAR_REDLER#2'
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.ARRANCAR_REDLER#2"
+    - Name: 'PARAR_REDLER#2'
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PARAR_REDLER#2"
+    - Name: 'ARRANCAR_REDLER#1A'
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.ARRANCAR_REDLER#1A"
+    - Name: 'PARAR_REDLER#1A'
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PARAR_REDLER#1A"
+    - Name: ARRANCAR_FRACTURADOR
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.ARRANCAR_FRACTURADOR"
+    - Name: PARAR_FRACTURADOR
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PARAR_FRACTURADOR"
+    - Name: 'ARRANCAR_REDLER#1'
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.ARRANCAR_REDLER#1"
+    - Name: 'PARAR_REDLER#1'
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PARAR_REDLER#1"
+    - Name: LLENAR_PASO1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.LLENAR_PASO1"
+    - Name: 1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.1"
+    - Name: 2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.2"
+    - Name: 3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.3"
+    - Name: 4
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.4"
+    - Name: 5
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.5"
+    - Name: 6
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.6"
+    - Name: 7
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.7"
+    - Name: 8_PASO1_COMPLETO
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.8_PASO1_COMPLETO"
+    - Name: HABILITAR_PASO1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.HABILITAR_PASO1"
+    - Name: MM_ABRIR_TAPA_DESCARGA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_TAPA_DESCARGA3"
+    - Name: ABRIR_TAPAR_DESCARGA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.ABRIR_TAPAR_DESCARGA3"
+    - Name: MM_CERRAR_TAPA_DESCARGA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_TAPA_DESCARGA3"
+    - Name: CERRAR_TAPA_DESCARGA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.CERRAR_TAPA_DESCARGA3"
+    - Name: MM_ABRIR_VALVULA_VAPOR_PPAL3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_VALVULA_VAPOR_PPAL3"
+    - Name: MM_CERRAR_VALVULA_VAPOR_PPAL3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_VALVULA_VAPOR_PPAL3"
+    - Name: VALVULA_VAPOR_PPAL3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_VAPOR_PPAL3"
+    - Name: MM_ABRIR_VALVULA_VAPOR_BYPASS3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_VALVULA_VAPOR_BYPASS3"
+    - Name: MM_CERRAR_VALVULA_VAPOR_BYPASS3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_VALVULA_VAPOR_BYPASS3"
+    - Name: VALVULA_VAPOR_BYPASS3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_VAPOR_BYPASS3"
+    - Name: MM_ABRIR_VALVULA_DESAIREACION_PPAL3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_VALVULA_DESAIREACION_PPAL3"
+    - Name: MM_CERRAR_VALVULA_DESAIREACION_PPAL3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_VALVULA_DESAIREACION_PPAL3"
+    - Name: VALVULA_DESAIREACION_PPAL3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_DESAIREACION_PPAL3"
+    - Name: MM_ABRIR_VALVULA_DESAIREACION_BYPASS3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_VALVULA_DESAIREACION_BYPASS3"
+    - Name: MM_CERRAR_VALVULA_DESAIREACION_BYPASS3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_VALVULA_DESAIREACION_BYPASS3"
+    - Name: VALVULA_DESAIREACION_BYPASS3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_DESAIREACION_BYPASS3"
+    - Name: MM_ABRIR_VALVULA_CONDESADO_PPAL3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_VALVULA_CONDESADO_PPAL3"
+    - Name: MM_CERRAR_VALVULA_CONDESADO_PPAL3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_VALVULA_CONDESADO_PPAL3"
+    - Name: VALVULA_CONDESADO_PPAL3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_CONDESADO_PPAL3"
+    - Name: MM_ABRIR_VALVULA_CONDENSADO_BYPASS3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_ABRIR_VALVULA_CONDENSADO_BYPASS3"
+    - Name: MM_CERRAR_VALVULA_CONDENSADO_BYPASS3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_CERRAR_VALVULA_CONDENSADO_BYPASS3"
+    - Name: VALVULA_CONDENSADO_BYPASS3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALVULA_CONDENSADO_BYPASS3"
+    - Name: SEÑAL_NORMALIZADA_PRESION3
+      Type: S7TiaProfinetTag
+      DataType: Float
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SEÑAL_NORMALIZADA_PRESION3"
+    - Name: SEÑAL_ESCALADA_PRESION3
+      Type: S7TiaProfinetTag
+      DataType: Float
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SEÑAL_ESCALADA_PRESION3"
+    - Name: 9
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.9"
+    - Name: 10
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.10"
+    - Name: 11
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.11"
+    - Name: Tag_1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.Tag_1"
+    - Name: PASO2_LLENAR_FRUTO_ESTERILIZADOR 1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PASO2_LLENAR_FRUTO_ESTERILIZADOR 1"
+    - Name: LLENAR_FRUTO_ESTERILIZADOR 1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.LLENAR_FRUTO_ESTERILIZADOR 1"
+    - Name: 20
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.20"
+    - Name: PASO2_PARAR_FRUTO_ESTERILIZADOR 1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PASO2_PARAR_FRUTO_ESTERILIZADOR 1"
+    - Name: 21_PASO2_COMPLETO
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.21_PASO2_COMPLETO"
+    - Name: HABILITAR_PASO_3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.HABILITAR_PASO_3"
+    - Name: 22
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.22"
+    - Name: SET_POINT_PRESION1
+      Type: S7TiaProfinetTag
+      DataType: Float
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SET_POINT_PRESION1"
+    - Name: PASO3_INHABILITAR_VALVULA_VAPOR_PPAL1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PASO3_INHABILITAR_VALVULA_VAPOR_PPAL1"
+    - Name: Tag_2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.Tag_2"
+    - Name: PASO3_ABRIR_VALVULA_VAPOR_BYPASS1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PASO3_ABRIR_VALVULA_VAPOR_BYPASS1"
+    - Name: SET_POINT_TIEMPO1
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SET_POINT_TIEMPO1"
+    - Name: VALOR_PRESENTE_TIEMPO1
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALOR_PRESENTE_TIEMPO1"
+    - Name: 23_PASO3_COMPLETO
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.23_PASO3_COMPLETO"
+    - Name: DESAIREACION1_5MIN
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.DESAIREACION1_5MIN"
+    - Name: HABILITAR_PASO4
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.HABILITAR_PASO4"
+    - Name: MM_PASO4
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_PASO4"
+    - Name: HABILITAR_MOTOR_SINFIN1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.HABILITAR_MOTOR_SINFIN1"
+    - Name: 24_PASO4_COMPLETO
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.24_PASO4_COMPLETO"
+    - Name: 25
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.25"
+    - Name: Tag_3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.Tag_3"
+    - Name: Tag_4
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.Tag_4"
+    - Name: FRUTO_VERDE1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.FRUTO_VERDE1"
+    - Name: FRUTO_MADURO1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.FRUTO_MADURO1"
+    - Name: FRUTO_SOBREMADURO1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.FRUTO_SOBREMADURO1"
+    - Name: PRESION_FRUTO_VERDE
+      Type: S7TiaProfinetTag
+      DataType: Float
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PRESION_FRUTO_VERDE"
+    - Name: PRESION_FRUTO_MADURO
+      Type: S7TiaProfinetTag
+      DataType: Float
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PRESION_FRUTO_MADURO"
+    - Name: PRESION_FRUTO_SOBREMADURO
+      Type: S7TiaProfinetTag
+      DataType: Float
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PRESION_FRUTO_SOBREMADURO"
+    - Name: TIEMPO_FRUTO_VERDE
+      Type: S7TiaProfinetTag
+      DataType: Duration
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.TIEMPO_FRUTO_VERDE"
+      - Name: Encoding
+        Type: BaseDataVariableType
+        DataType: Encoding
+    - Name: TIEMPO_FRUTO_MADURO
+      Type: S7TiaProfinetTag
+      DataType: Duration
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.TIEMPO_FRUTO_MADURO"
+      - Name: Encoding
+        Type: BaseDataVariableType
+        DataType: Encoding
+    - Name: TIEMPO_FRUTO_SOBREMADURO
+      Type: S7TiaProfinetTag
+      DataType: Duration
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.TIEMPO_FRUTO_SOBREMADURO"
+      - Name: Encoding
+        Type: BaseDataVariableType
+        DataType: Encoding
+    - Name: FRUTO_HIBRIDO1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.FRUTO_HIBRIDO1"
+    - Name: TIEMPO_FRUTO_HIBRIDO
+      Type: S7TiaProfinetTag
+      DataType: Duration
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.TIEMPO_FRUTO_HIBRIDO"
+      - Name: Encoding
+        Type: BaseDataVariableType
+        DataType: Encoding
+    - Name: PRESION_FRUTO_HIBRIDO
+      Type: S7TiaProfinetTag
+      DataType: Float
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PRESION_FRUTO_HIBRIDO"
+    - Name: SETPOINT1_AJUSTADO
+      Type: S7TiaProfinetTag
+      DataType: Float
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SETPOINT1_AJUSTADO"
+    - Name: 'VALOR_PRESENTE_TIEMPO1_#2'
+      Type: S7TiaProfinetTag
+      DataType: Duration
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALOR_PRESENTE_TIEMPO1_#2"
+      - Name: Encoding
+        Type: BaseDataVariableType
+        DataType: Encoding
+    - Name: Tag_5
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.Tag_5"
+    - Name: Tag_6
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.Tag_6"
+    - Name: Tag_7
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.Tag_7"
+    - Name: Tag_8
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.Tag_8"
+    - Name: HABILITAR_INYECCION_VAPOR3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.HABILITAR_INYECCION_VAPOR3"
+    - Name: LLENAR3_PASO1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.LLENAR3_PASO1"
+    - Name: HABILITAR_LLENAR3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.HABILITAR_LLENAR3"
+    - Name: 26_PASO1_COMPLETO3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.26_PASO1_COMPLETO3"
+    - Name: PASO2_LLENAR_FRUTO_ESTERILIZADOR3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PASO2_LLENAR_FRUTO_ESTERILIZADOR3"
+    - Name: 27
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.27"
+    - Name: PASO2_PARAR_FRUTO_ESTERILIZADOR3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PASO2_PARAR_FRUTO_ESTERILIZADOR3"
+    - Name: 28_PASO2_COMPLETO3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.28_PASO2_COMPLETO3"
+    - Name: PILOTO_FRUTO_VERDE1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PILOTO_FRUTO_VERDE1"
+    - Name: PILOTO_FRUTO_MADURO1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PILOTO_FRUTO_MADURO1"
+    - Name: PILOTO_FRUTO_HIBRIDO1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PILOTO_FRUTO_HIBRIDO1"
+    - Name: PILOTO_FRUTO_SOBREMADURO1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PILOTO_FRUTO_SOBREMADURO1"
+    - Name: HABILITAR_PASO3_ESTIRILIZADOR3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.HABILITAR_PASO3_ESTIRILIZADOR3"
+    - Name: 30
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.30"
+    - Name: SET_POINT_PRESION3
+      Type: S7TiaProfinetTag
+      DataType: Float
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SET_POINT_PRESION3"
+    - Name: SET_POINT_PRESION3_AJUSTADO
+      Type: S7TiaProfinetTag
+      DataType: Float
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SET_POINT_PRESION3_AJUSTADO"
+    - Name: PASO3_INHABILITAR_VALVULA_VAPOR_PPAL3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PASO3_INHABILITAR_VALVULA_VAPOR_PPAL3"
+    - Name: PASO3_ABRIR_VALVULA_VAPOR_BYPASS3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PASO3_ABRIR_VALVULA_VAPOR_BYPASS3"
+    - Name: Tag_9
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.Tag_9"
+    - Name: VALOR_PRESENTE_TIEMPO3
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALOR_PRESENTE_TIEMPO3"
+    - Name: 31_PASO3_COMPLETO3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.31_PASO3_COMPLETO3"
+    - Name: SET_POINT_TIEMPO3
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SET_POINT_TIEMPO3"
+    - Name: Tag_10
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.Tag_10"
+    - Name: FRUTO_VERDE3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.FRUTO_VERDE3"
+    - Name: FRUTO_MADURO3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.FRUTO_MADURO3"
+    - Name: FRUTO_SOBREMADURO3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.FRUTO_SOBREMADURO3"
+    - Name: FRUTO_HIBRIDO3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.FRUTO_HIBRIDO3"
+    - Name: PILOTO_FRUTO_VERDE3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PILOTO_FRUTO_VERDE3"
+    - Name: PILOTO_FRUTO_MADURO3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PILOTO_FRUTO_MADURO3"
+    - Name: PILOTO_FRUTO_SOBREMADURO3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PILOTO_FRUTO_SOBREMADURO3"
+    - Name: PILOTO_FRUTO_HIBRIDO3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PILOTO_FRUTO_HIBRIDO3"
+    - Name: Tag_12
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.Tag_12"
+    - Name: HABILITAR_PASO4_ESTERILIZADOR3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.HABILITAR_PASO4_ESTERILIZADOR3"
+    - Name: MM_PASO4_ESRETILIZADOR3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_PASO4_ESRETILIZADOR3"
+    - Name: 32_HABILITAR_PASO4
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.32_HABILITAR_PASO4"
+    - Name: 33_PASO4_COMPLETO
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.33_PASO4_COMPLETO"
+    - Name: HABILITAR_MOTOR_SINFIN3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.HABILITAR_MOTOR_SINFIN3"
+    - Name: LLENAR2_PASO1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.LLENAR2_PASO1"
+    - Name: HABILITAR_LLENAR2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.HABILITAR_LLENAR2"
+    - Name: 34_PASO1_COMPLETO2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.34_PASO1_COMPLETO2"
+    - Name: 35
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.35"
+    - Name: PASO2_LLENAR_FRUTO_ESTERILIZADOR2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PASO2_LLENAR_FRUTO_ESTERILIZADOR2"
+    - Name: 36_PASO2_COMPLETO2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.36_PASO2_COMPLETO2"
+    - Name: PASO2_PARAR_FRUTO_ESTERILIZADOR2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PASO2_PARAR_FRUTO_ESTERILIZADOR2"
+    - Name: Tag_13
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.Tag_13"
+    - Name: HABILITAR2_PASO_3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.HABILITAR2_PASO_3"
+    - Name: 37
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.37"
+    - Name: PASO3_ABRIR_VALVULA_VAPOR_BYPASS2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PASO3_ABRIR_VALVULA_VAPOR_BYPASS2"
+    - Name: PASO3_INHABILITAR_VALVULA_VAPOR_PPAL2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PASO3_INHABILITAR_VALVULA_VAPOR_PPAL2"
+    - Name: Tag_14
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.Tag_14"
+    - Name: 38_PASO3_COMPLETO2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.38_PASO3_COMPLETO2"
+    - Name: SET_POINT_TIEMPO2
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SET_POINT_TIEMPO2"
+    - Name: VALOR_PRESENTE_TIEMPO2
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.VALOR_PRESENTE_TIEMPO2"
+    - Name: SET_POINT_PRESION2
+      Type: S7TiaProfinetTag
+      DataType: Float
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SET_POINT_PRESION2"
+    - Name: SET_POINT_PRESION2_AJUSTADO
+      Type: S7TiaProfinetTag
+      DataType: Float
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SET_POINT_PRESION2_AJUSTADO"
+    - Name: Tag_15
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.Tag_15"
+    - Name: FRUTO_VERDE2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.FRUTO_VERDE2"
+    - Name: FRUTO_MADURO2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.FRUTO_MADURO2"
+    - Name: FRUTO_SOBREMADURO2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.FRUTO_SOBREMADURO2"
+    - Name: FRUTO_HIBRIDO2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.FRUTO_HIBRIDO2"
+    - Name: PILOTO_FRUTO_VERDE2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PILOTO_FRUTO_VERDE2"
+    - Name: PILOTO_FRUTO_MADURO2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PILOTO_FRUTO_MADURO2"
+    - Name: PILOTO_FRUTO_SOBREMADURO2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PILOTO_FRUTO_SOBREMADURO2"
+    - Name: PILOTO_FRUTO_HIBRIDO2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PILOTO_FRUTO_HIBRIDO2"
+    - Name: HABILITAR2_PASO4
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.HABILITAR2_PASO4"
+    - Name: 39
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.39"
+    - Name: MM_PASO4_ESTERILIZADOR2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.MM_PASO4_ESTERILIZADOR2"
+    - Name: HABILITAR_MOTOR_SINFIN2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.HABILITAR_MOTOR_SINFIN2"
+    - Name: Tag_16
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.Tag_16"
+    - Name: 40_PASO4_COMPLETO
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.40_PASO4_COMPLETO"
+    - Name: TIEMPO_CONDENSADOS1
+      Type: S7TiaProfinetTag
+      DataType: Duration
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.TIEMPO_CONDENSADOS1"
+      - Name: Encoding
+        Type: BaseDataVariableType
+        DataType: Encoding
+    - Name: TIEMPO_CONDENSADOS2
+      Type: S7TiaProfinetTag
+      DataType: Duration
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.TIEMPO_CONDENSADOS2"
+      - Name: Encoding
+        Type: BaseDataVariableType
+        DataType: Encoding
+    - Name: TIEMPO_CONDENSADOS3
+      Type: S7TiaProfinetTag
+      DataType: Duration
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.TIEMPO_CONDENSADOS3"
+      - Name: Encoding
+        Type: BaseDataVariableType
+        DataType: Encoding
+    - Name: TIEMPO_CONDENSADO1_FINAL
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.TIEMPO_CONDENSADO1_FINAL"
+    - Name: TIEMPO_CONDENSADO2_FINAL
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.TIEMPO_CONDENSADO2_FINAL"
+    - Name: TIEMPO_CONDENSADO3_FINAL
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.TIEMPO_CONDENSADO3_FINAL"
+    - Name: TIEMPO_CONDENSADO1+
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.TIEMPO_CONDENSADO1+"
+    - Name: TIEMPO_CONDENSADO2+
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.TIEMPO_CONDENSADO2+"
+    - Name: TIEMPO_CONDENSADO3+
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.TIEMPO_CONDENSADO3+"
+    - Name: SEGURIDAD_POR_PRESION3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SEGURIDAD_POR_PRESION3"
+    - Name: SEGURIDAD_POR_PRESION2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SEGURIDAD_POR_PRESION2"
+    - Name: SEGURIDAD_POR_PRESION1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.SEGURIDAD_POR_PRESION1"
+    - Name: PRESION_AIRE_COMPRIMIDO
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PRESION_AIRE_COMPRIMIDO"
+    - Name: CICLO_CONDENSADO3
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.CICLO_CONDENSADO3"
+    - Name: CICLO_CONDENSADO3_FINAL
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.CICLO_CONDENSADO3_FINAL"
+    - Name: CICLO_CONDENSADO2
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.CICLO_CONDENSADO2"
+    - Name: CICLO_CONDENSADO2_FINAL
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.CICLO_CONDENSADO2_FINAL"
+    - Name: CICLO_CONDENSADO1
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.CICLO_CONDENSADO1"
+    - Name: CICLO_CONDENSADO1_FINAL
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.CICLO_CONDENSADO1_FINAL"
+    - Name: TARA_ESTERILIZADOR_1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.TARA_ESTERILIZADOR_1"
+    - Name: TARA_ESTERILIZADOR_2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.TARA_ESTERILIZADOR_2"
+    - Name: TARA_ESTERILIZADOR_3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.TARA_ESTERILIZADOR_3"
+    - Name: DESAIREACION_ESTERILIZADOR1
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.DESAIREACION_ESTERILIZADOR1"
+    - Name: DESAIREACION_ESTERILIZADOR2
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.DESAIREACION_ESTERILIZADOR2"
+    - Name: DESAIREACION_ESTERILIZADOR3
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.DESAIREACION_ESTERILIZADOR3"
+    - Name: DESAIREACION_ESTERILIZADOR1_RET
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.DESAIREACION_ESTERILIZADOR1_RET"
+    - Name: DESAIREACION_ESTERILIZADOR2_RET
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.DESAIREACION_ESTERILIZADOR2_RET"
+    - Name: DESAIREACION_ESTERILIZADOR3_RET
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.DESAIREACION_ESTERILIZADOR3_RET"
+    - Name: DESAIREACION_ESTERILIZADOR1_FINAL
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.DESAIREACION_ESTERILIZADOR1_FINAL"
+    - Name: DESAIREACION_ESTERILIZADOR2_FINAL
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.DESAIREACION_ESTERILIZADOR2_FINAL"
+    - Name: DESAIREACION_ESTERILIZADOR3_FINAL
+      Type: S7TiaProfinetTag
+      DataType: Int32
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.DESAIREACION_ESTERILIZADOR3_FINAL"
+    - Name: PARAR_VALVULA_VAPORPPAL3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PARAR_VALVULA_VAPORPPAL3"
+    - Name: REINICIAR_VALVULA_VAPORPPAL3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.REINICIAR_VALVULA_VAPORPPAL3"
+    - Name: PARAR_VALVULA_VAPORPPAL2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PARAR_VALVULA_VAPORPPAL2"
+    - Name: REINICIAR_VALVULA_VAPORPPAL2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.REINICIAR_VALVULA_VAPORPPAL2"
+    - Name: PARAR_VALVULA_VAPORPPAL1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PARAR_VALVULA_VAPORPPAL1"
+    - Name: REINICIAR_VALVULA_VAPORPPAL1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.REINICIAR_VALVULA_VAPORPPAL1"
+    - Name: TIEMPO_FRUTO_MEZCLA
+      Type: S7TiaProfinetTag
+      DataType: Duration
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.TIEMPO_FRUTO_MEZCLA"
+      - Name: Encoding
+        Type: BaseDataVariableType
+        DataType: Encoding
+    - Name: PRESION_FRUTO_MEZCLA
+      Type: S7TiaProfinetTag
+      DataType: Float
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PRESION_FRUTO_MEZCLA"
+    - Name: FRUTO_MEZCLA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.FRUTO_MEZCLA2"
+    - Name: FRUTO_MEZCLA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.FRUTO_MEZCLA3"
+    - Name: FRUTO_MEZCLA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.FRUTO_MEZCLA1"
+    - Name: PILOTO_FRUTO_MEZCLA2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PILOTO_FRUTO_MEZCLA2"
+    - Name: PILOTO_FRUTO_MEZCLA3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PILOTO_FRUTO_MEZCLA3"
+    - Name: PILOTO_FRUTO_MEZCLA1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PILOTO_FRUTO_MEZCLA1"
+    - Name: PRESION_LINEA_PPAL
+      Type: S7TiaProfinetTag
+      DataType: Int16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PRESION_LINEA_PPAL"
+    - Name: PRESION_PPAL_NORMALIZADA
+      Type: S7TiaProfinetTag
+      DataType: Float
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PRESION_PPAL_NORMALIZADA"
+    - Name: PRESION_PPAL_ESCALADA
+      Type: S7TiaProfinetTag
+      DataType: Float
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.PRESION_PPAL_ESCALADA"
+    - Name: contador_baches1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.contador_baches1"
+    - Name: activacion_contador_baches1
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.activacion_contador_baches1"
+    - Name: total_baches_1
+      Type: S7TiaProfinetTag
+      DataType: Int16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.total_baches_1"
+    - Name: contador_baches2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.contador_baches2"
+    - Name: activacion_contador_baches2
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.activacion_contador_baches2"
+    - Name: total_baches_2
+      Type: S7TiaProfinetTag
+      DataType: Int16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.total_baches_2"
+    - Name: contador_baches3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.contador_baches3"
+    - Name: activacion_contador_baches3
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.activacion_contador_baches3"
+    - Name: total_baches_3
+      Type: S7TiaProfinetTag
+      DataType: Int16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.total_baches_3"
+    - Name: total_baches_proceso
+      Type: S7TiaProfinetTag
+      DataType: Int16
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.total_baches_proceso"
+    - Name: reset_conteo_baches
+      Type: S7TiaProfinetTag
+      DataType: Boolean
+      Children:
+      - Name: SymbolName
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "PLC_1.Tags.Tabla de variables estándar.reset_conteo_baches"

@@ -1,0 +1,772 @@
+Name: Tridecanter_2(558)
+Type: FolderType
+Children:
+- Name: Estado_Tridecanter_2
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/DEC/MOT/LEI/SIT"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Estado_motor_Tridecanter_2
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/DEC/MOT/LEI/STS"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Horometro_motor_Tridecanter_2
+  Type: BaseDataVariableType
+  DataType: Int32
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/DEC/MOT/LEI/HOR"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Fallas_2
+  Type: BaseDataVariableType
+  DataType: Boolean
+  ValueRank: OneDimension
+  ArrayDimensions: [13]
+  Children:
+  - Name: DynamicLink_0
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/Default tag table/DEFEITO_GERAL_DECANTER"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+    - Name: ParentArrayIndex
+      Type: BaseVariableType
+      DataType: UInt32
+      ValueRank: ScalarOrOneDimension
+  - Name: DynamicLink_1
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/Default tag table/SIS_EME_ACI_CNF"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+    - Name: ParentArrayIndex
+      Type: BaseVariableType
+      DataType: UInt32
+      ValueRank: ScalarOrOneDimension
+      Value: 1
+  - Name: DynamicLink_2
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/Default tag table/DEFEITO_INVERSOR_DECANTER"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+    - Name: ParentArrayIndex
+      Type: BaseVariableType
+      DataType: UInt32
+      ValueRank: ScalarOrOneDimension
+      Value: 2
+  - Name: DynamicLink_3
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/Default tag table/DEFEITO_SOBRE_CORRENTE_DECANTER"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+    - Name: ParentArrayIndex
+      Type: BaseVariableType
+      DataType: UInt32
+      ValueRank: ScalarOrOneDimension
+      Value: 3
+  - Name: DynamicLink_4
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/Default tag table/DEFEITO_RPM_IGUAL"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+    - Name: ParentArrayIndex
+      Type: BaseVariableType
+      DataType: UInt32
+      ValueRank: ScalarOrOneDimension
+      Value: 4
+  - Name: DynamicLink_5
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/Default tag table/DEFEITO_RPM_MINIMO_TAMBOR"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+    - Name: ParentArrayIndex
+      Type: BaseVariableType
+      DataType: UInt32
+      ValueRank: ScalarOrOneDimension
+      Value: 5
+  - Name: DynamicLink_6
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/Default tag table/DEFEITO_RPM_MAXIMO_TAMBOR"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+    - Name: ParentArrayIndex
+      Type: BaseVariableType
+      DataType: UInt32
+      ValueRank: ScalarOrOneDimension
+      Value: 6
+  - Name: DynamicLink_7
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/Default tag table/DEFEITO_RPM_MINIMO_CARACOL"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+    - Name: ParentArrayIndex
+      Type: BaseVariableType
+      DataType: UInt32
+      ValueRank: ScalarOrOneDimension
+      Value: 7
+  - Name: DynamicLink_8
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/Default tag table/DEFEITO_RPM_MAXIMO_CARACOL"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+    - Name: ParentArrayIndex
+      Type: BaseVariableType
+      DataType: UInt32
+      ValueRank: ScalarOrOneDimension
+      Value: 8
+  - Name: DynamicLink_9
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/Default tag table/DEFEITO_BOMBA_1_ALIMENTACAO"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+    - Name: ParentArrayIndex
+      Type: BaseVariableType
+      DataType: UInt32
+      ValueRank: ScalarOrOneDimension
+      Value: 9
+  - Name: DynamicLink_10
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/Default tag table/DEFEITO_BOMBA_2_ALIMENTACAO"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+    - Name: ParentArrayIndex
+      Type: BaseVariableType
+      DataType: UInt32
+      ValueRank: ScalarOrOneDimension
+      Value: 10
+  - Name: DynamicLink_11
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/Default tag table/DEFEITO_BOMBA_1_DESARENADOR"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+    - Name: ParentArrayIndex
+      Type: BaseVariableType
+      DataType: UInt32
+      ValueRank: ScalarOrOneDimension
+      Value: 11
+  - Name: DynamicLink_12
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/Default tag table/DEFEITO_BOMBA_2_DESARENADOR"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+    - Name: ParentArrayIndex
+      Type: BaseVariableType
+      DataType: UInt32
+      ValueRank: ScalarOrOneDimension
+      Value: 12
+- Name: Estadomotor_BmbAlimentac_1_2
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/ALM/BBA/LEI/ST1"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Estadomotor_BmbAlimentac_2_2
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/ALM/BBA/LEI/ST2"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Horometro_BmbaAlimentac_1_2
+  Type: BaseDataVariableType
+  DataType: Int32
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/ALM/BBA/LEI/HO1"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Horometro_BmbaAlimentac_2_2
+  Type: BaseDataVariableType
+  DataType: Int32
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/ALM/BBA/LEI/HO2"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: EstadoMotor_BmbaDesareneador_1_2
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/DES/BBA/LEI/ST1"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: EstadoMotor_BmbaDesareneador_2_2
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/DES/BBA/LEI/ST2"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: NivelBajo_TkAlimentacion_2
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/SEN/ALM/TAN/LEI/BAI"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: NivelAlto_TkAlimentacion_2
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/SEN/ALM/TAN/LEI/ALT"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: NivelBajo_TkDesarenador_2
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/SEN/DES/TAN/LEI/BAI"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: NivelAlto_TkDesarenador_2
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/SEN/DES/TAN/LEI/ALT"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: PV_VelocidadBba_Alimentacion_2_1
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/Default tag table/BBA_ALM_LEI_VEL_AUX"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: SP_VelocidadBba_Desarenador_2_1
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/DES/BBA/SET/VEL"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: HorometroBba_Desarenador1_2
+  Type: BaseDataVariableType
+  DataType: Int32
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/DES/BBA/LEI/HO1"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: HorometroBba_Desarenador2_2
+  Type: BaseDataVariableType
+  DataType: Int32
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/DES/BBA/LEI/HO2"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Nivel_TK_DESA2
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/SEN/DES/TAN/LEI/NIV"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Nivel_TK_ALM2
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/SEN/ALM/TAN/LEI/NIV"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: VelocidadBba_Desarenador_2_1
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/DES/BBA/LEI/VEL"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: SP_VelocidadBba_Alimentacion_2_1
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/DEC/PRO/SET/VEL"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Corriente_motor_Tridecanter_2
+  Type: AnalogItemType
+  DataType: Float
+  Children:
+  - Name: EURange
+    Type: RangeType
+    DataType: Range
+    Children:
+    - Name: Low
+      Type: BaseDataVariableType
+      DataType: Double
+    - Name: High
+      Type: BaseDataVariableType
+      DataType: Double
+      Value: 100.0
+  - Name: EngineeringUnits
+    Type: EUInformationType
+    DataType: EUInformation
+    Children:
+    - Name: UnitId
+      Type: BaseDataVariableType
+      DataType: Int32
+      Value: 4279632
+    - Name: DisplayName
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+    - Name: Description
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+  - Name: ExpressionEvaluator1
+    Type: ExpressionEvaluator
+    Children:
+    - Name: Expression
+      Type: BaseDataVariableType
+      DataType: String
+      ReferenceType: HasParameter
+      Value: "round({0})"
+    - Name: ns=5;Source0
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/DEC/MOT/LEI/COR"
+- Name: RPM_Tambor_2
+  Type: AnalogItemType
+  DataType: Int16
+  Children:
+  - Name: EURange
+    Type: RangeType
+    DataType: Range
+    Children:
+    - Name: Low
+      Type: BaseDataVariableType
+      DataType: Double
+    - Name: High
+      Type: BaseDataVariableType
+      DataType: Double
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/SEN/DEC/TAM/LEI/RPM"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: RPM_Caracol_2
+  Type: AnalogItemType
+  DataType: Int16
+  Children:
+  - Name: EURange
+    Type: RangeType
+    DataType: Range
+    Children:
+    - Name: Low
+      Type: BaseDataVariableType
+      DataType: Double
+    - Name: High
+      Type: BaseDataVariableType
+      DataType: Double
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/SEN/DEC/CAR/LEI/RPM"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: PV_Tridecanter_2
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/DEC/MOT/SET/VEL"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: SP_VelocidadBba_Desarenador_2_2
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/DES/BBA/SET/VEL"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: SP_VelocidadBba_Alimentacion_2_2
+  Type: BaseDataVariableType
+  DataType: Int16
+- Name: VelocidadBba_Alimentacion_2_2
+  Type: BaseDataVariableType
+  DataType: Int16
+- Name: VelocidadBba_Desarenador_2_2
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/DES/BBA/LEI/VEL"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'SP_TiempoLimpieza_TC-2'
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/DEC/HIG/SET/TPO"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'PV_TiempoLimpieza_TC-2'
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/DEC/HIG/LEI/TPO"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'SP_CiclosLimpieza_TC-2'
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/DEC/HIG/SET/CIC"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'PV_CiclosLimpieza_TC-2'
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/DEC/HIG/LEI/CIC"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'SP_VelMinLimp_TC-2'
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/DEC/HIG/SET/MIN"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'SP_VelMaxLimp_TC-2'
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/DEC/HIG/SET/MAX"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'PV_VelTamLimp_TC-2'
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/SEN/DEC/TAM/LEI/RPM"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'VelBombLimp_TC-2'
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/DEC/HIG/SET/VEL"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'LimpiezaActiva_TC-2'
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/LISTA DE DB/DEC/DEC/HIG/CMD/LIG"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'SPTiempoLubrica_TC-2'
+  Type: BaseDataVariableType
+  DataType: Int16
+- Name: 'TiempoActualLubricHo_TC-2'
+  Type: BaseDataVariableType
+  DataType: Int16
+- Name: 'TiempoActualLubricMin_TC-2'
+  Type: BaseDataVariableType
+  DataType: Int16
+- Name: 'SPCiclosLubric_TC-2'
+  Type: BaseDataVariableType
+  DataType: Int16
+- Name: 'ContadorCiclosLubric_TC-2'
+  Type: BaseDataVariableType
+  DataType: Int16
+- Name: 'CicloActualLubri_TC-2'
+  Type: BaseDataVariableType
+  DataType: Int16
+- Name: 'SPFlujoLubric_TC-2'
+  Type: BaseDataVariableType
+  DataType: Int16
+- Name: 'FlujoActualLubri_TC-2'
+  Type: BaseDataVariableType
+  DataType: Int16
+- Name: 'BitLubriActiva_TC-2'
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: 'Sel_Bba1_Des_TC-2'
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/Default tag table/SEL_BBA_DES1"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'Sel_Bba2_Des_TC-2'
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver2/S7TIAPROFINETStation1_TC-2/Tags/PLC_1/Default tag table/SEL_BBA_DES2"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- File: CHUMACERA_DELANTERA/CHUMACERA_DELANTERA.yaml
+- File: CHUMACERA_TRASERA/CHUMACERA_TRASERA.yaml

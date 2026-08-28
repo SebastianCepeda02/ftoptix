@@ -1,0 +1,171 @@
+Name: Caldera 1
+Type: FolderType
+Children:
+- Name: EnablePresion
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Value: true
+- Name: EnableTemHogar
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Value: true
+- Name: EnableFlujo
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Value: true
+- Name: EnableNivel
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Value: true
+- Name: EnableTemSalGasPiro
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Value: true
+- Name: EnableTempSalVapor
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Value: true
+- Name: EnableTempEntAguaEcono
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Value: true
+- Name: EnableAperDamp
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Value: true
+- Name: AutoScalingX
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: TiempoVentana
+  Type: BaseDataVariableType
+  DataType: Duration
+- Name: DataLogStartDate
+  Type: BaseDataVariableType
+  DataType: DateTime
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../../NetLogic/DataLoggerExporter6/From"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: DataLogStoptDate
+  Type: BaseDataVariableType
+  DataType: DateTime
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../../NetLogic/DataLoggerExporter6/To"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Presion
+  Type: BaseDataVariableType
+  DataType: Float
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../../CommDrivers/ModbusDriver2/ModbusStation1/Tags/VAR_MAPING/I_ANALOGAS/PRESION_VAPOR"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Temp_Hogar
+  Type: BaseDataVariableType
+  DataType: Float
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../../CommDrivers/ModbusDriver2/ModbusStation1/Tags/VAR_MAPING/I_ANALOGAS/TEMP_HOGAR"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: FlujoVapor
+  Type: BaseDataVariableType
+  DataType: Float
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../../CommDrivers/ModbusDriver2/ModbusStation1/Tags/VAR_MAPING/I_ANALOGAS/F_VAPOR"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Nivel_Agua
+  Type: BaseDataVariableType
+  DataType: Float
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../../CommDrivers/ModbusDriver2/ModbusStation1/Tags/VAR_MAPING/I_ANALOGAS/NIVEL_AGUA"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Temp_Sal_Gas_Piro
+  Type: BaseDataVariableType
+  DataType: Float
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../../CommDrivers/ModbusDriver2/ModbusStation1/Tags/VAR_MAPING/I_ANALOGAS/TEM_SAL_GASES_PIROTU"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Temp_Sal_Vapor
+  Type: BaseDataVariableType
+  DataType: Float
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../../CommDrivers/ModbusDriver2/ModbusStation1/Tags/VAR_MAPING/I_ANALOGAS/TEMP_SAL_VAPOR"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Temp_Ent_Agua_Econo
+  Type: BaseDataVariableType
+  DataType: Float
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../../CommDrivers/ModbusDriver2/ModbusStation1/Tags/VAR_MAPING/I_ANALOGAS/T_ENT_ECO"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Apertura_Damper
+  Type: BaseDataVariableType
+  DataType: Float
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../../CommDrivers/ModbusDriver2/ModbusStation1/Tags/VAR_MAPING/I_ANALOGAS/APERTURA_DAMPER"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2

@@ -1,0 +1,8 @@
+Name: CommDrivers
+Type: CommDriversCategoryFolder
+Children:
+- File: S7TIAPROFINETDriver1/S7TIAPROFINETDriver1.yaml
+- File: S7TIAPROFINETDriver2/S7TIAPROFINETDriver2.yaml
+- File: ModbusDriver1/ModbusDriver1.yaml
+- File: ModbusDriver2/ModbusDriver2.yaml
+- File: ModbusDriver3/ModbusDriver3.yaml

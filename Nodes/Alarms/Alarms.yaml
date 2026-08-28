@@ -1,0 +1,11 @@
+Name: Alarms
+Id: g=3293e7cd8de0bb06cc725e017a984470
+Type: AlarmsCategoryFolder
+Children:
+- File: Esterilizador_1/Esterilizador_1.yaml
+- File: Esterilizador_2/Esterilizador_2.yaml
+- File: Esterilizador_3/Esterilizador_3.yaml
+- File: Eventos_Sistema/Eventos_Sistema.yaml
+- File: Clarificacion_Dinamica/Clarificacion_Dinamica.yaml
+- File: Caldera1/Caldera1.yaml
+- File: Caldera2/Caldera2.yaml

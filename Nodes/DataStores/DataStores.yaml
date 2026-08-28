@@ -1,0 +1,724 @@
+Name: DataStores
+Type: DataStoresCategoryFolder
+Children:
+- Name: EmbeddedDatabase1
+  Id: g=b87d414db262777dbe4b547c722c321d
+  Type: SQLiteStore
+  Children:
+  - Name: Tables
+    Type: BaseObjectType
+    Children:
+    - Name: DataLogger1
+      Id: g=076b004e7b746092dbe1eca2a87b8246
+      Type: SQLiteStoreTable
+      Children:
+      - Class: Reference
+        Target: ns=13;i=12
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=15
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=21
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=20
+        Direction: Forward
+      - Name: Columns
+        Type: BaseObjectType
+        Children:
+        - Name: LocalTimestamp
+          Type: StoreColumn
+          DataType: DateTime
+        - Name: Presion_Esterilizador1
+          Type: StoreColumn
+          DataType: Float
+        - Name: Presion_Esterilizador2
+          Type: StoreColumn
+          DataType: Float
+        - Name: Presion_Esterilizador3
+          Type: StoreColumn
+          DataType: Float
+        - Name: Presion_Esterilizador4
+          Type: StoreColumn
+          DataType: Float
+        - Name: Presión_Línea_Principal
+          Type: StoreColumn
+          DataType: Float
+        - Name: Timestamp
+          Type: StoreColumn
+          DataType: UtcTime
+    - Name: DataLogger2
+      Id: g=2aa928bd33e091f5617fb0a850cc6273
+      Type: SQLiteStoreTable
+      Children:
+      - Class: Reference
+        Target: ns=13;i=12
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=15
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=21
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=20
+        Direction: Forward
+      - Name: Columns
+        Type: BaseObjectType
+        Children:
+        - Name: LocalTimestamp
+          Type: StoreColumn
+          DataType: DateTime
+        - Name: Timestamp
+          Type: StoreColumn
+          DataType: UtcTime
+        - Name: Contador_Bache_E1
+          Type: StoreColumn
+          DataType: Int16
+        - Name: Contador_Bache_E2
+          Type: StoreColumn
+          DataType: Int16
+        - Name: Contador_Bache_E3
+          Type: StoreColumn
+          DataType: Int16
+        - Name: Contador_Bache_E4
+          Type: StoreColumn
+          DataType: Int16
+        - Name: Contador_Total
+          Type: StoreColumn
+          DataType: Int16
+    - Name: DataLogger3
+      Id: g=37b6b3a3ccf9217e531eb4c292859ccf
+      Type: SQLiteStoreTable
+      Children:
+      - Class: Reference
+        Target: ns=13;i=12
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=15
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=21
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=20
+        Direction: Forward
+      - Name: Columns
+        Type: BaseObjectType
+        Children:
+        - Name: LocalTimestamp
+          Type: StoreColumn
+          DataType: DateTime
+        - Name: Timestamp
+          Type: StoreColumn
+          DataType: UtcTime
+        - Name: RPM_CaracolTC1
+          Type: StoreColumn
+          DataType: Int16
+        - Name: RPM_TamborTC1
+          Type: StoreColumn
+          DataType: Int16
+        - Name: PV_BmbAlimentacionTC1
+          Type: StoreColumn
+          DataType: Int16
+        - Name: 'CiclosLimpiezaTranscurridos_TC-1'
+          Type: StoreColumn
+          DataType: Int16
+        - Name: 'CorrienteMotorTC-1'
+          Type: StoreColumn
+          DataType: Int16
+    - Name: DataLogger4
+      Id: g=612da83c376e41a26774b7612dd52bc3
+      Type: SQLiteStoreTable
+      Children:
+      - Class: Reference
+        Target: ns=13;i=12
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=15
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=21
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=20
+        Direction: Forward
+      - Name: Columns
+        Type: BaseObjectType
+        Children:
+        - Name: LocalTimestamp
+          Type: StoreColumn
+          DataType: DateTime
+        - Name: Timestamp
+          Type: StoreColumn
+          DataType: UtcTime
+        - Name: RPM_CaracolTC2
+          Type: StoreColumn
+          DataType: Int16
+        - Name: RPM_TamborTC2
+          Type: StoreColumn
+          DataType: Int16
+        - Name: PV_BmbAlimentacionTC2
+          Type: StoreColumn
+          DataType: Int16
+        - Name: 'CiclosLimpiezaTranscurridos_TC-2'
+          Type: StoreColumn
+          DataType: Int16
+        - Name: 'CorrienteMotorTC-2'
+          Type: StoreColumn
+          DataType: Float
+    - Name: EventLogger1
+      Type: SQLiteStoreTable
+      Children:
+      - Class: Reference
+        Target: ns=13;i=12
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=15
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=21
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=20
+        Direction: Forward
+      - Name: Columns
+        Type: BaseObjectType
+    - Name: DataLogger6
+      Id: g=d6c1e7dce12e4c54ee58aa19773872f2
+      Type: SQLiteStoreTable
+      Children:
+      - Class: Reference
+        Target: ns=13;i=12
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=15
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=21
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=20
+        Direction: Forward
+      - Name: Columns
+        Type: BaseObjectType
+        Children:
+        - Name: LocalTimestamp
+          Type: StoreColumn
+          DataType: DateTime
+        - Name: 'Temperatura Chumacera Delantera TC-2'
+          Type: StoreColumn
+          DataType: Float
+        - Name: 'Vibración Chumacera Delantera TC-2'
+          Type: StoreColumn
+          DataType: Float
+        - Name: 'GPP Chumacera Delantera TC-2'
+          Type: StoreColumn
+          DataType: Float
+        - Name: 'Temperatura Chumacera Trasera TC-2'
+          Type: StoreColumn
+          DataType: Float
+        - Name: 'Vibración Chumacera Trasera TC-2'
+          Type: StoreColumn
+          DataType: Float
+        - Name: 'GPP Chumacera Trasera TC-2'
+          Type: StoreColumn
+          DataType: Float
+        - Name: Timestamp
+          Type: StoreColumn
+          DataType: UtcTime
+    - Name: DataLogger7
+      Id: g=97ff14349e966d49cbdf6fc38477535f
+      Type: SQLiteStoreTable
+      Children:
+      - Class: Reference
+        Target: ns=13;i=12
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=15
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=21
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=20
+        Direction: Forward
+      - Name: Columns
+        Type: BaseObjectType
+        Children:
+        - Name: LocalTimestamp
+          Type: StoreColumn
+          DataType: DateTime
+        - Name: 'Temperatura Chumacera Delantera TC-1'
+          Type: StoreColumn
+          DataType: Float
+        - Name: 'Vibración Chumacera Delantera TC-1'
+          Type: StoreColumn
+          DataType: Float
+        - Name: 'GPP Chumacera Delantera TC-1'
+          Type: StoreColumn
+          DataType: Float
+        - Name: 'Temperatura Chumacera Trasera TC-1'
+          Type: StoreColumn
+          DataType: Float
+        - Name: 'Vibración Chumacera Trasera TC-1'
+          Type: StoreColumn
+          DataType: Float
+        - Name: 'GPP Chumacera Trasera TC-1'
+          Type: StoreColumn
+          DataType: Float
+        - Name: Timestamp
+          Type: StoreColumn
+          DataType: UtcTime
+  - Class: Reference
+    Target: ns=29;i=30
+    Direction: Forward
+  - Class: Reference
+    Target: ns=29;i=33
+    Direction: Forward
+  - Name: MaxColumnNameLength
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: MaxColumnCount
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: DataTypeCompatibilityMap
+    Type: BaseDataVariableType
+    DataType: NodeId
+    AccessLevel: Read
+    ValueRank: OneOrMoreDimensions
+    ArrayDimensions: [0,0]
+  - Name: Status
+    Type: PropertyType
+    DataType: StoreStatus
+    AccessLevel: Read
+    Value: 2
+  - Class: Reference
+    Target: ns=13;i=22
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=6
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=8
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=25
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=38
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=41
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=44
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=53
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=55
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=57
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=59
+    Direction: Forward
+  - Name: InMemory
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: ProjectLoadedEventHandler1
+    Type: EventHandler
+    Children:
+    - Name: ListenEventType
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/EventTypes/BaseEventType/ProjectLoadedEvent"
+    - Name: ListenObject
+      Type: NodePointer
+      DataType: NodeId
+      ReferenceType: HasProperty
+      Value: "/Objects/SCADA_PPW_17_DIC_2024"
+      Children:
+      - Name: Kind
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/ObjectTypes/BaseObjectType"
+      - Name: NodeClass
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+    - Name: MethodsToCall
+      Type: BaseObjectType
+      Children:
+      - Name: MethodContainer1
+        Type: BaseObjectType
+        Children:
+        - Name: ns=5;ObjectPointer
+          Type: NodePointer
+          DataType: NodeId
+          Children:
+          - Name: Kind
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType"
+          - Name: DynamicLink
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../..@NodeId"
+            Children:
+            - Name: Mode
+              Type: BaseVariableType
+              DataType: DynamicLinkMode
+              Value: 2
+        - Name: ns=5;Method
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "Backup"
+        - Name: InputArguments
+          Type: BaseObjectType
+          Children:
+          - Name: OutputFilePath
+            Type: BaseDataVariableType
+            DataType: ResourceUri
+            Description: {"NamespaceIndex":13,"TextId":"BackupOutputFilePathDescription"}
+            Value: "file:///D:/DB_OPTIX"
+        - Name: OutputArguments
+          Type: BaseObjectType
+          Children:
+          - Name: Result
+            Type: BaseDataVariableType
+            DataType: Boolean
+            Description: {"NamespaceIndex":13,"TextId":"BackupResultDescription"}
+      - Name: MethodContainer2
+        Type: BaseObjectType
+        Children:
+        - Name: ns=5;ObjectPointer
+          Type: NodePointer
+          DataType: NodeId
+          Children:
+          - Name: Kind
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType"
+          - Name: DynamicLink
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../..@NodeId"
+            Children:
+            - Name: Mode
+              Type: BaseVariableType
+              DataType: DynamicLinkMode
+              Value: 2
+        - Name: ns=5;Method
+          Type: BaseDataVariableType
+          DataType: String
+          Value: "Restore"
+        - Name: InputArguments
+          Type: BaseObjectType
+          Children:
+          - Name: InputFilePath
+            Type: BaseDataVariableType
+            DataType: ResourceUri
+            Description: {"NamespaceIndex":13,"TextId":"RestoreInputFilePathDescription"}
+            Value: "file:///D:/DB_OPTIX"
+        - Name: OutputArguments
+          Type: BaseObjectType
+          Children:
+          - Name: Result
+            Type: BaseDataVariableType
+            DataType: Boolean
+            Description: {"NamespaceIndex":13,"TextId":"RestoreResultDescription"}
+    - Name: EventArguments
+      Type: ProjectLoadedEvent
+      Children:
+      - Name: Project
+        Type: BaseVariableType
+        DataType: NodeId
+      - Name: EventId
+        Type: PropertyType
+        DataType: ByteString
+      - Name: EventType
+        Type: PropertyType
+        DataType: NodeId
+      - Name: SourceNode
+        Type: PropertyType
+        DataType: NodeId
+      - Name: SourceName
+        Type: PropertyType
+        DataType: String
+      - Name: Time
+        Type: PropertyType
+        DataType: UtcTime
+      - Name: ReceiveTime
+        Type: PropertyType
+        DataType: UtcTime
+      - Name: LocalTime
+        Type: PropertyType
+        DataType: TimeZoneDataType
+      - Name: Message
+        Type: PropertyType
+        DataType: LocalizedText
+      - Name: Severity
+        Type: PropertyType
+        DataType: UInt16
+      - Name: ConditionClassId
+        Type: PropertyType
+        DataType: NodeId
+      - Name: ConditionClassName
+        Type: PropertyType
+        DataType: LocalizedText
+      - Name: ConditionSubClassId
+        Type: PropertyType
+        DataType: NodeId
+        ValueRank: OneDimension
+        ArrayDimensions: [0]
+      - Name: ConditionSubClassName
+        Type: PropertyType
+        DataType: LocalizedText
+        ValueRank: OneDimension
+        ArrayDimensions: [0]
+  - Name: InsertValues
+    Id: g=8ed85046fb304a45b4dc743205d75efe
+    Type: NetLogic
+    Children:
+    - Class: Method
+      Name: InsertCustomQuery
+  - Name: InsertValues1
+    Id: g=1aa0e5f3a274e71a7ce5b2e5bd9287d6
+    Type: NetLogic
+    Children:
+    - Class: Method
+      Name: InsertCustomQuery
+- Name: DB_CALDERA1
+  Id: g=c7dc12c81057ebfce33800879b921e55
+  Type: SQLiteStore
+  Children:
+  - Name: Tables
+    Type: BaseObjectType
+    Children:
+    - Name: DB_Caldera1
+      Id: g=fb2e459af2867849cd8d09d750fcbb78
+      Type: SQLiteStoreTable
+      Children:
+      - Class: Reference
+        Target: ns=13;i=12
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=15
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=21
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=20
+        Direction: Forward
+      - Name: Columns
+        Type: BaseObjectType
+        Children:
+        - Name: Timestamp
+          Type: StoreColumn
+          DataType: UtcTime
+        - Name: LocalTimestamp
+          Type: StoreColumn
+          DataType: DateTime
+        - Name: Presion
+          Type: StoreColumn
+          DataType: Float
+        - Name: Temp_Hogar
+          Type: StoreColumn
+          DataType: Float
+        - Name: FlujoVapor
+          Type: StoreColumn
+          DataType: Float
+        - Name: Nivel_Agua
+          Type: StoreColumn
+          DataType: Float
+        - Name: Temp_Sal_Gas_Piro
+          Type: StoreColumn
+          DataType: Float
+        - Name: Temp_Sal_Vapor
+          Type: StoreColumn
+          DataType: Float
+        - Name: Temp_Ent_Agua_Econo
+          Type: StoreColumn
+          DataType: Float
+        - Name: Apertura_Damper
+          Type: StoreColumn
+          DataType: Float
+  - Class: Reference
+    Target: ns=29;i=30
+    Direction: Forward
+  - Class: Reference
+    Target: ns=29;i=33
+    Direction: Forward
+  - Name: MaxColumnNameLength
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: MaxColumnCount
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: DataTypeCompatibilityMap
+    Type: BaseDataVariableType
+    DataType: NodeId
+    AccessLevel: Read
+    ValueRank: OneOrMoreDimensions
+    ArrayDimensions: [0,0]
+  - Name: Status
+    Type: PropertyType
+    DataType: StoreStatus
+    AccessLevel: Read
+    Value: 2
+  - Class: Reference
+    Target: ns=13;i=22
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=6
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=8
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=25
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=38
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=41
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=44
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=53
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=55
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=57
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=59
+    Direction: Forward
+- Name: DB_CALDERA2
+  Id: g=ba1514369f5c801d0f5b6ece1bcd899f
+  Type: SQLiteStore
+  Children:
+  - Name: Tables
+    Type: BaseObjectType
+    Children:
+    - Name: DB_Caldera2
+      Id: g=d77cc8e2201c5915280d926182313540
+      Type: SQLiteStoreTable
+      Children:
+      - Class: Reference
+        Target: ns=13;i=12
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=15
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=21
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=20
+        Direction: Forward
+      - Name: Columns
+        Type: BaseObjectType
+        Children:
+        - Name: Timestamp
+          Type: StoreColumn
+          DataType: UtcTime
+        - Name: LocalTimestamp
+          Type: StoreColumn
+          DataType: DateTime
+        - Name: PRESION_VAPOR
+          Type: StoreColumn
+          DataType: Float
+        - Name: TEMP_HOGAR
+          Type: StoreColumn
+          DataType: Float
+        - Name: F_VAPOR
+          Type: StoreColumn
+          DataType: Float
+        - Name: NIVEL_AGUA
+          Type: StoreColumn
+          DataType: Float
+        - Name: TEM_SAL_GASES_PIROTU
+          Type: StoreColumn
+          DataType: Float
+        - Name: TEMP_SAL_VAPOR
+          Type: StoreColumn
+          DataType: Float
+        - Name: T_ENT_ECO
+          Type: StoreColumn
+          DataType: Float
+        - Name: APERTURA_DAMPER
+          Type: StoreColumn
+          DataType: Float
+  - Class: Reference
+    Target: ns=29;i=30
+    Direction: Forward
+  - Class: Reference
+    Target: ns=29;i=33
+    Direction: Forward
+  - Name: MaxColumnNameLength
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: MaxColumnCount
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: DataTypeCompatibilityMap
+    Type: BaseDataVariableType
+    DataType: NodeId
+    AccessLevel: Read
+    ValueRank: OneOrMoreDimensions
+    ArrayDimensions: [0,0]
+  - Name: Status
+    Type: PropertyType
+    DataType: StoreStatus
+    AccessLevel: Read
+    Value: 2
+  - Class: Reference
+    Target: ns=13;i=22
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=6
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=8
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=25
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=38
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=41
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=44
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=53
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=55
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=57
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=59
+    Direction: Forward

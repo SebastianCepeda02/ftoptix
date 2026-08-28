@@ -1,0 +1,726 @@
+Name: Tridecanter_1(601)
+Type: FolderType
+Children:
+- Name: Estado_Tridecanter
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_StatusTC"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Estado_motor_Tridecanter
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_StatusMotorTC"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Horometro_motor_Tridecanter
+  Type: BaseDataVariableType
+  DataType: Int32
+  Children:
+  - Name: ExpressionEvaluator1
+    Type: ExpressionEvaluator
+    Children:
+    - Name: Expression
+      Type: BaseDataVariableType
+      DataType: String
+      ReferenceType: HasParameter
+      Value: "round({0} / 65556)"
+    - Name: ns=5;Source0
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_HorometromotorTC"
+- Name: Fallas
+  Type: BaseDataVariableType
+  DataType: Boolean
+  ValueRank: OneDimension
+  ArrayDimensions: [10]
+  Children:
+  - Name: DynamicLink_0
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/Tags_Alarmas/M301_EmergenciaActivada"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+    - Name: ParentArrayIndex
+      Type: BaseVariableType
+      DataType: UInt32
+      ValueRank: ScalarOrOneDimension
+  - Name: DynamicLink_1
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/Tags_Alarmas/M302_FallaVFDdecanter"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+    - Name: ParentArrayIndex
+      Type: BaseVariableType
+      DataType: UInt32
+      ValueRank: ScalarOrOneDimension
+      Value: 1
+  - Name: DynamicLink_2
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/Tags_Alarmas/M303_FallaVFDbomba1AlimentDec"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+    - Name: ParentArrayIndex
+      Type: BaseVariableType
+      DataType: UInt32
+      ValueRank: ScalarOrOneDimension
+      Value: 2
+  - Name: DynamicLink_3
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/Tags_Alarmas/M304_AlarmaVelMaxCaracol"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+    - Name: ParentArrayIndex
+      Type: BaseVariableType
+      DataType: UInt32
+      ValueRank: ScalarOrOneDimension
+      Value: 3
+  - Name: DynamicLink_4
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/Tags_Alarmas/M305_AlarmaVelMinCaracol"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+    - Name: ParentArrayIndex
+      Type: BaseVariableType
+      DataType: UInt32
+      ValueRank: ScalarOrOneDimension
+      Value: 4
+  - Name: DynamicLink_5
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/Tags_Alarmas/M306_AlarmaVelMaxTambor"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+    - Name: ParentArrayIndex
+      Type: BaseVariableType
+      DataType: UInt32
+      ValueRank: ScalarOrOneDimension
+      Value: 5
+  - Name: DynamicLink_6
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/Tags_Alarmas/M307_AlarmaVelMinTambor"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+    - Name: ParentArrayIndex
+      Type: BaseVariableType
+      DataType: UInt32
+      ValueRank: ScalarOrOneDimension
+      Value: 6
+  - Name: DynamicLink_7
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/Tags_Alarmas/M325_FallaBomba1Desarenador"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+    - Name: ParentArrayIndex
+      Type: BaseVariableType
+      DataType: UInt32
+      ValueRank: ScalarOrOneDimension
+      Value: 7
+  - Name: DynamicLink_8
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/Tags_Alarmas/M326_FallaBomba2Desarenador"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+    - Name: ParentArrayIndex
+      Type: BaseVariableType
+      DataType: UInt32
+      ValueRank: ScalarOrOneDimension
+      Value: 8
+  - Name: DynamicLink_9
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/Tags_Alarmas/M327_FallaSobreCorrienteDecanter"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+    - Name: ParentArrayIndex
+      Type: BaseVariableType
+      DataType: UInt32
+      ValueRank: ScalarOrOneDimension
+      Value: 9
+- Name: Estadomotor_BmbAlimentac_1_1
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_StatusBbaAlimentac1"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Horometro_BmbaAlimentac_1_1
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_HorometroBbaAliment1"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: EstadoMotor_BmbaDesareneador_1_1
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_StatusBbaDesarenador1"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: EstadoMotor_BmbaDesareneador_2_1
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_StatusBbaDesarenador2"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: NivelBajo_TkAlimentacion
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_M238_BitNivelBajoTkAlm"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: NivelAlto_TkAlimentacion
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_M239_BitNivelAltoTkAlm"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: NivelBajo_TkDesarenador
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_M238_BitNivelBajoTkAlm"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: NivelAlto_TkDesarenador
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: VelocidadBba_Alimentacion1_1
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_PV_VelBbaAlimentacion"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: SP_VelocidadBba_Desarenador1_1
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_SP_VelBbaDesarenador"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: HorometroBba_Desarenador1_1
+  Type: BaseDataVariableType
+  DataType: Int32
+  Children:
+  - Name: ExpressionEvaluator1
+    Type: ExpressionEvaluator
+    Children:
+    - Name: Expression
+      Type: BaseDataVariableType
+      DataType: String
+      ReferenceType: HasParameter
+      Value: "round({0} / 65556)"
+    - Name: ns=5;Source0
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_HorometroBbaDesaren1"
+- Name: HorometroBba_Desarenador2_1
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_HorometroBbaDesaren2"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Nivel_TK_ALM1
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: StringFormatter1
+    Type: StringFormatter
+    Children:
+    - Name: Format
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      ReferenceType: HasParameter
+      Value: {"LocaleId":"en-US","Text":"{0:d}"}
+    - Name: ns=5;Source0
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: ExpressionEvaluator1
+        Type: ExpressionEvaluator
+        Children:
+        - Name: Expression
+          Type: BaseDataVariableType
+          DataType: String
+          ReferenceType: HasParameter
+          Value: "(({0} * 100) / 1900)"
+        - Name: ns=5;Source0
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_NivelTKAlimentac1"
+- Name: Nivel_TK_DESA1
+  Type: BaseDataVariableType
+  DataType: Int16
+- Name: VelocidadBba_Desarenador1_1
+  Type: BaseDataVariableType
+  DataType: Int16
+- Name: SP_VelocidadBba_Alimentacion1_1
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_SP_BbaAlimentacion"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Corriente_motor_Tridecanter1
+  Type: AnalogItemType
+  DataType: Int16
+  Children:
+  - Name: EURange
+    Type: RangeType
+    DataType: Range
+    Children:
+    - Name: Low
+      Type: BaseDataVariableType
+      DataType: Double
+    - Name: High
+      Type: BaseDataVariableType
+      DataType: Double
+      Value: 100.0
+  - Name: EngineeringUnits
+    Type: EUInformationType
+    DataType: EUInformation
+    Children:
+    - Name: UnitId
+      Type: BaseDataVariableType
+      DataType: Int32
+      Value: 4279632
+    - Name: DisplayName
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+    - Name: Description
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+  - Name: ExpressionEvaluator1
+    Type: ExpressionEvaluator
+    Children:
+    - Name: Expression
+      Type: BaseDataVariableType
+      DataType: String
+      ReferenceType: HasParameter
+      Value: "{0} / 100"
+    - Name: ns=5;Source0
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_PV_CorrienteMotorTC"
+- Name: RPM_Tambor_1
+  Type: AnalogItemType
+  DataType: Int16
+  Children:
+  - Name: EURange
+    Type: RangeType
+    DataType: Range
+    Children:
+    - Name: Low
+      Type: BaseDataVariableType
+      DataType: Double
+    - Name: High
+      Type: BaseDataVariableType
+      DataType: Double
+      Value: 3000.0
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_PV_RPMTambor"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: RPM_Caracol_1
+  Type: AnalogItemType
+  DataType: Int16
+  Children:
+  - Name: EURange
+    Type: RangeType
+    DataType: Range
+    Children:
+    - Name: Low
+      Type: BaseDataVariableType
+      DataType: Double
+    - Name: High
+      Type: BaseDataVariableType
+      DataType: Double
+      Value: 3000.0
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_PV_RPMCaracol"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: PV_Tridecanter_1
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: SP_VelocidadBba_Desarenador1_2
+  Type: BaseDataVariableType
+  DataType: Int16
+- Name: SP_VelocidadBba_Alimentacion1_2
+  Type: BaseDataVariableType
+  DataType: Int16
+- Name: VelocidadBba_Alimentacion1_2
+  Type: BaseDataVariableType
+  DataType: Int16
+- Name: 'TiempoLimpieza_TC-1'
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: ExpressionEvaluator1
+    Type: ExpressionEvaluator
+    Children:
+    - Name: Expression
+      Type: BaseDataVariableType
+      DataType: String
+      ReferenceType: HasParameter
+      Value: "{0}/10"
+    - Name: ns=5;Source0
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_HorometroTiempoLimpieza"
+- Name: 'CiclosLimpiezaTranscurridos_TC-1'
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_ContadorCicLimpieza"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'VelMinLimp_TC-1'
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_VelMiinLimp"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'VelMaxLimp_TC-1'
+  Type: BaseDataVariableType
+  DataType: Int32
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_VelMaxLimp"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'VelBombLimp_TC-1'
+  Type: BaseDataVariableType
+  DataType: Int32
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_VelOpBbaLimp"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'CiclosLimpiezaActual_TC-1'
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_ContadorCiclLimpActual"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'LimpiezaActiva_TC-1'
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_M211_BitLimpiezaActiva"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'SPTiempoLubrica_TC-1'
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_SP_TiempoLubricación"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'TiempoActualLubricHo_TC-1'
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_TiempoActualLubricHoras"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'TiempoActualLubricMin_TC-1'
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_TiempoActualLubricMinuts"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'SPCiclosLubric_TC-1'
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_SPCiclosLubric"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'ContadorCiclosLubric_TC-1'
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_ContadorCiclosLubric"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'CicloActualLubric_TC-1'
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_CicloActualLubric"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'SPFlujoLubric_TC-1'
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_SP_FlujoLubricacion"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'FlujoActualLubri_TC-1'
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_FlujoActualLubric"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: 'BitLubriActiva_TC-1'
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/TC-1_M211_BitLimpiezaActiva"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- File: CHUMACERA_DELANTERA/CHUMACERA_DELANTERA.yaml
+- File: CHUMACERA_TRASERA/CHUMACERA_TRASERA.yaml

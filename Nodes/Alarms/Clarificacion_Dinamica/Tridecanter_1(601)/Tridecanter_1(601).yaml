@@ -1,0 +1,880 @@
+Name: Tridecanter_1(601)
+Id: g=d2761590b2ae4db8f3f47bcb987bbf63
+Type: FolderType
+Children:
+- Name: ParoEmergencia
+  Id: g=4dee52d54e3a657b98739746c96f7c55
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=9b325e1e487881b9bb29c4333c3d0fdc
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=64689a37c82fcc0ce3ab0acf8bfe600f
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=3002301cca26ff335d90c82eb15f7859
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/Tags_Alarmas/M301_EmergenciaActivada"
+      Children:
+      - Name: Mode
+        Id: g=aaaac55ad941760a5ff7bfe0f144795d
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=b11b561e8d8dfaef36728912a6269a45
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Name: Message
+    Id: g=660e8eba82b5ac781cade08d1212e056
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"Falla - Paro de Emergencia Accionado - Tridecanter 1"}
+  - Name: Severity
+    Id: g=4a7a73fdfcd8124ededcf3c61280bbd2
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 900
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+- Name: FallaInversorTridecanter
+  Id: g=c53748ee792cda8d3572e8ca88cfcd36
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=9cea8d5d5754e2cb83b621aff5553978
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=f3b6e0a8f54a36ab19968d628fe03960
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=38e63b7e63a041c5b673b1db9a55c3b1
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/Tags_Alarmas/M302_FallaVFDdecanter"
+      Children:
+      - Name: Mode
+        Id: g=9c1a4afc13c497a82a36d52df2ede5a7
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=709b72ab5ab7adb4426c345a548fdfeb
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Name: Message
+    Id: g=e7adc9be5fdb176824b97806a09bcad1
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"Falla - Inversor en Falla - Tridecanter 1"}
+  - Name: Severity
+    Id: g=39e9f9d4ad9ec49b311b90c520d82753
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 600
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+- Name: SobreCorriente
+  Id: g=1dc0a65cfe1ddeb7ebdc672967cd4941
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=a7238048b711250848be8b614b2b3280
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=c6ecaaded5742828070d737085cfb3ab
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=b17285f4141a144069c3b0eba4cd21ca
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/Tags_Alarmas/M327_FallaSobreCorrienteDecanter"
+      Children:
+      - Name: Mode
+        Id: g=f72b9ff3a5bb344b6f05c1489047cedb
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=e1423d294f3b2fba2b3eb608f024b987
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Name: Message
+    Id: g=811f73115f5784ed011881c57bba2f9f
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"Falla - Sobre Corriente - Tridecanter 1"}
+  - Name: Severity
+    Id: g=15808ad2ed9d37af88b43fa283393463
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 600
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+- Name: FallaRPMminimaTambor
+  Id: g=4b60a56b4b41265680cbf89c386f2491
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=442f032575dd33f2bfbcb1f2ce73cf4a
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=6b85c4e683f47fd35eb1795134ce783c
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=007102a4e07ff4e65865d6895fbf1d96
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/Tags_Alarmas/M307_AlarmaVelMinTambor"
+      Children:
+      - Name: Mode
+        Id: g=11e66c219a8155214ac36de2f2810ebb
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=88eeecb1422526b2a84efd3504dd6881
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Name: Message
+    Id: g=dcb54eb204f0b7919b594efe35973480
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"Falla - La consigna de RPM en el Tambor están en el Valor Mínimo - Tridecanter 1"}
+  - Name: Severity
+    Id: g=dde6c73af8c6bae43df52bfc8b12a78d
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 300
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+- Name: FallaRPMmaximaTambor
+  Id: g=5abf1db97a7f1b98749f1d2d4c3c5c31
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=3f2b16ed09b68f5293f9de8baea63cd5
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=0872bbd42985dddd55d602166040e2e3
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=6b328dac2c49ad059ca0e90b37a202dd
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/Tags_Alarmas/M306_AlarmaVelMaxTambor"
+      Children:
+      - Name: Mode
+        Id: g=2445379c580814a8b36cecfd4b8b9fdd
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=d9dfde780985e3964d50edf0be9377f2
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Name: Message
+    Id: g=933d104a4c6e18292e3c3bfae65c3941
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"Falla - La consigna de RPM en el Tambor están en el Valor Máximo - Tridecanter 1"}
+  - Name: Severity
+    Id: g=4cf830598870831c5cf26cc134a8eec5
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 600
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+- Name: FallaRPMminimaCaracol
+  Id: g=828a9fcb339c69be4d316f4fd9db89b6
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=1f8358bd3a8285e25f8e92113e5cd9e0
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=ceaef9f0a6371773eb9674b3f1de1836
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=0920d876f16c21254ec31f9c7d7aaea2
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/Tags_Alarmas/M305_AlarmaVelMinCaracol"
+      Children:
+      - Name: Mode
+        Id: g=39fe82e71441c755b44b6277005b6b90
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=0636cac436b714da87f53eb871a80337
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Name: Message
+    Id: g=3d392f12a82297ed5f80a87778ff7e10
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"Falla - La consigna de RPM en el Caracol están en el Valor Mínimo - Tridecanter 1"}
+  - Name: Severity
+    Id: g=1f480b3ccc13f0504a75f893e5aa62c2
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 300
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+- Name: FallaRPMmaximaCaracol
+  Id: g=e21bf30de5b7357196b112ee7b63dac3
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=f74cb42a5eb4005824efbec606cd0641
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=0846dd3d6e390fdea0bdff68ab96b5be
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=eccaca5cd974d0dd6bec9cb6da3683ae
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/Tags_Alarmas/M304_AlarmaVelMaxCaracol"
+      Children:
+      - Name: Mode
+        Id: g=b08410bd5c56fc57a5905e88ec6e3eba
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=2bcc7328a063745d79b84f57866b0204
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Name: Message
+    Id: g=1e36599c3d6aa07f82c90a37c61a077e
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"Falla - La consigna de RPM en el Caracol están en el Valor Máximo - Tridecanter 1"}
+  - Name: Severity
+    Id: g=0d2e0421c3bda4ca90f8c0114d7a3f02
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 600
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+- Name: FallaBmbaAlimentacion1
+  Id: g=b9e2c2a257c401e07ca1c605f029b65c
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=a1aa2a735423cc62889b0cc3a3b1788a
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=93fd09f36d95ea723c5820b9dd7ac382
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=7d942514492311dfc54b8b9556b886b8
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/Tags_Alarmas/M303_FallaVFDbomba1AlimentDec"
+      Children:
+      - Name: Mode
+        Id: g=1b10d8663858977c4ba7ba6f128bad29
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=8170dcf7cfaeb460676c5ca9b76cd592
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Name: Message
+    Id: g=14c8a2819bbb2f1f0763744b89f3173a
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"Falla - Bomba 1 de Alimentación - Tridecanter 1"}
+  - Name: Severity
+    Id: g=33b577fd86c91c26a61b938bf7901dcb
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 900
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+- Name: FallaBmbaDesarenador1
+  Id: g=a59afeb20d1b8736434fd262830ef4a9
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=2a5f4c4da8a8014df8daf6bbef952d26
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=0a29a363024528f41ebe349af4ac83d3
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=0746bfd3123159c1632a503d0bb1be7b
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/Tags_Alarmas/M325_FallaBomba1Desarenador"
+      Children:
+      - Name: Mode
+        Id: g=4ad157d15265485c1b0f909422f6be67
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=332e84e8312d91ccffaa4dcbb11a3c97
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Name: Message
+    Id: g=4247ddad7ea8a7adea8e035ba7afe59c
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"Falla - Bomba 1 Desarenador - Tridecanter 1"}
+  - Name: Severity
+    Id: g=4ae58a10168429c6b738ca06d120a37d
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 900
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+- Name: FallaBmbaDesarenador2
+  Id: g=da57a33edc0743877fd17327ca532792
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=606881f2cdf9950251b8dccd123f7a9b
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=58bde379a0adf053a802b24d77b908e6
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=c7707188897bb301a582a62569e5f5c0
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../../CommDrivers/ModbusDriver1/ModbusStation1_TC-1/Tags/Tags_Alarmas/M326_FallaBomba2Desarenador"
+      Children:
+      - Name: Mode
+        Id: g=85ffe3a59ac05285ac15ffd727859aa8
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=39ac4f2166134377d7c4454328005b21
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Name: Message
+    Id: g=11a64ed7f261bcce680b0045ac02891e
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"Falla - Bomba 2 Desarernador - Tridecanter 1 "}
+  - Name: Severity
+    Id: g=e6825f63481684c9deda34ddcaeec1ad
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 900
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+- Name: FallaNivelAltoTkAliment
+  Id: g=c2a7243e4e70e2964fb35ae01e8535d2
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=5518ca8e4313d71be1eae1414b4abd8f
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=f911be89fe7c87e4e8e531dd2220d1b9
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=6e765257d58ea19cb65641e2d6ab7fa9
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../../Model/Tridecanter_1(601)/NivelAlto_TkAlimentacion"
+      Children:
+      - Name: Mode
+        Id: g=299e065622ff001c3fb6ba5bb74c7d75
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=244bfa7b92eea12fc9fc2e732d7fe894
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Name: Severity
+    Id: g=782fa446db315832026727eb5efb2b9a
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 600
+  - Name: Message
+    Id: g=603f2fb29d828ae56b0d7a1dfc5f9c01
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"Nivel Alto Tanque de Homogenización TC-1"}
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward
+- Name: FallaNivelBajoTkAliment
+  Id: g=09a78c4ef69db8255783252ec15d94de
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=b1e578bf3b98174e2037d7fa2c74ad4a
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=d1654f2bc2426d9e07b80c90ac050091
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=75ef7d512424313ce2a9fb29a3efd5dd
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../../../Model/Tridecanter_1(601)/NivelBajo_TkDesarenador"
+      Children:
+      - Name: Mode
+        Id: g=8375e1722bc9ea9fd8c2bd298e7f1bd6
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=f841397baf779bbfa8e7bd016694cd29
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=25;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=83
+    Direction: Forward
+  - Name: Severity
+    Id: g=b5e63c5f5498719981a7f12472c4a396
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 300
+  - Name: Message
+    Id: g=c7fc366503156b1769917ce632ef5776
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"Nivel Bajo en el Tanque de Homogenización TC-1"}
+  - Class: Reference
+    Target: ns=25;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=154
+    Direction: Forward

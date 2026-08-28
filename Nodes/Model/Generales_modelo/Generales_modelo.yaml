@@ -1,0 +1,309 @@
+Name: Generales_modelo
+Type: FolderType
+Children:
+- Name: FechaHora
+  Type: BaseDataVariableType
+  DataType: DateTime
+  Value: "2023-11-01T17:48:00.0000000"
+- Name: BaseTiempo
+  Type: BaseDataVariableType
+  DataType: Duration
+  Value: "0:00:01:00.0000000"
+- Name: Bomba_hidraulica_M006
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver1/S7TIAPROFINETStation1/Tags/PLC_1/Tabla de variables estándar/BOMBA_HIDRAULICA_M006"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Presion_aire_comprimido
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver1/S7TIAPROFINETStation1/Tags/PLC_1/Tabla de variables estándar/PRESION_AIRE_COMPRIMIDO"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Bomba_hidraulica_M007
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver1/S7TIAPROFINETStation1/Tags/PLC_1/Tabla de variables estándar/BOMBA_HIDRAULICA_M007"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: TempCambio_Este1
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: TempCambio_Este2
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: TempCambio_Este3
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: TempCambio_Este4
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: InicioBache_Est1
+  Id: g=2543f955fd8c10b53baf2c1dba72b2da
+  Type: BaseDataVariableType
+  DataType: DateTime
+- Name: FinBache_Est1
+  Id: g=743c60e4fc18973e261fc019a65d4e16
+  Type: BaseDataVariableType
+  DataType: DateTime
+- Name: FolderPath
+  Type: BaseDataVariableType
+  DataType: AbsoluteResourceUri
+  Value: "%PROJECTDIR%\\CSV"
+- Name: TiempoVentanaE1
+  Type: BaseDataVariableType
+  DataType: Duration
+  Value: "0:00:01:00.0000000"
+- Name: TiempoVentanaweb
+  Id: g=c88c3ac473183b6516bb1712988e71d9
+  Type: BaseDataVariableType
+  DataType: Duration
+  Value: "0:00:01:00.0000000"
+- Name: Var_prueba
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Value: true
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver1/S7TIAPROFINETStation1/Tags/PLC/Table/Tag_30"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: InicioBache_Est2
+  Id: g=3d2e625342951e1917a0e53df66f44c9
+  Type: BaseDataVariableType
+  DataType: DateTime
+- Name: FinBache_Est2
+  Id: g=925d6fac86a71a80b32ad6e9386d5e20
+  Type: BaseDataVariableType
+  DataType: DateTime
+- Name: InicioBache_Est3
+  Id: g=1a2539ae7bc98ef0f6503645390fd78d
+  Type: BaseDataVariableType
+  DataType: DateTime
+- Name: FinBache_Est3
+  Id: g=32b8558fdecf839ddfa028ce00736804
+  Type: BaseDataVariableType
+  DataType: DateTime
+- Name: InicioBache_Est4
+  Id: g=8c1d692a424362a9c7bd367cc08c626b
+  Type: BaseDataVariableType
+  DataType: DateTime
+- Name: FinBache_Est4
+  Id: g=7ceef6ff5838f9bc54af7a26505beb14
+  Type: BaseDataVariableType
+  DataType: DateTime
+- Name: MAIL
+  Type: BaseDataVariableType
+  DataType: String
+  Value: "johnfmonroy@gmail.com"
+- Name: BacheE1
+  Type: BaseDataVariableType
+  DataType: Int32
+  Children:
+  - Name: ExpressionEvaluator1
+    Type: ExpressionEvaluator
+    Children:
+    - Name: Expression
+      Type: BaseDataVariableType
+      DataType: String
+      ReferenceType: HasParameter
+      Value: "{0}"
+    - Name: ns=5;Source0
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Type: DynamicLink
+        DataType: NodePath
+- Name: Presion_ppal
+  Type: BaseDataVariableType
+  DataType: Float
+  Children:
+  - Name: DynamicLink
+    Type: DynamicLink
+    DataType: NodePath
+    Value: "../../../CommDrivers/S7TIAPROFINETDriver1/S7TIAPROFINETStation1/Tags/PLC_1/Tabla de variables estándar/PRESION_PPAL_ESCALADA"
+    Children:
+    - Name: Mode
+      Type: BaseVariableType
+      DataType: DynamicLinkMode
+      Value: 2
+- Name: Total_Baches_Proceso
+  Type: BaseDataVariableType
+  DataType: Int16
+  Children:
+  - Name: ExpressionEvaluator1
+    Type: ExpressionEvaluator
+    Children:
+    - Name: Expression
+      Type: BaseDataVariableType
+      DataType: String
+      ReferenceType: HasParameter
+      Value: "{0} + {1} + {2} + {3}"
+    - Name: ns=5;Source0
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../../Esterilizador_1/Contador_Baches_E1"
+    - Name: ns=5;Source1
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../../Esterilizador_2/Contador_Baches_E2"
+    - Name: ns=5;Source2
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../../Esterilizador_3/Contador_Baches_E3"
+    - Name: ns=5;Source3
+      Type: BaseDataVariableType
+      DataType: BaseDataType
+      ReferenceType: HasSource
+      Children:
+      - Name: DynamicLink
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../../Esterilizador_4/Contador_Baches_E4"
+- Name: Desde_Pie
+  Type: BaseDataVariableType
+  DataType: DateTime
+- Name: Hasta_Pie
+  Type: BaseDataVariableType
+  DataType: DateTime
+- Name: TempcambioWeb_Este1
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: TempcambioWeb_Este2
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: TempcambioWeb_Este3
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: TempcambioWeb_Este4
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: Variables_Consulta
+  Id: g=de016a8f18d99dcdaede3f9ecab831db
+  Type: BaseObjectType
+  Children:
+  - Name: Presion_Esterilizador1
+    Id: g=222ca696f8d8fced17a936fb07cdd766
+    Type: BaseDataVariableType
+    DataType: Float
+  - Name: Presion_Esterilizador2
+    Type: BaseDataVariableType
+    DataType: Float
+  - Name: Presion_Esterilizador3
+    Type: BaseDataVariableType
+    DataType: Float
+  - Name: Presion_Esterilizador4
+    Type: BaseDataVariableType
+    DataType: Float
+- Name: Fechainicio
+  Type: BaseDataVariableType
+  DataType: DateTime
+- Name: Fechafin
+  Type: BaseDataVariableType
+  DataType: DateTime
+- Name: Reporteiniciodia
+  Type: BaseDataVariableType
+  DataType: DateTime
+- Name: Reportefindia
+  Type: BaseDataVariableType
+  DataType: DateTime
+- Name: Fechareporte
+  Type: BaseDataVariableType
+  DataType: DateTime
+  Value: "2024-04-04T09:00:00.0000000"
+- Name: HoraInicioReporte
+  Type: BaseDataVariableType
+  DataType: TimeString
+  Value: "12:00:00 AM"
+- Name: HoraFinReporte
+  Type: BaseDataVariableType
+  DataType: TimeString
+  Value: "11:59:00 PM"
+- Name: TiempoVentanaE2
+  Type: BaseDataVariableType
+  DataType: Duration
+  Value: "0:00:01:00.0000000"
+- Name: TiempoVentanaE3
+  Type: BaseDataVariableType
+  DataType: Duration
+  Value: "0:00:01:00.0000000"
+- Name: TiempoVentanaE4
+  Type: BaseDataVariableType
+  DataType: Duration
+  Value: "0:00:01:00.0000000"
+- Name: TiempoVentanaTC1
+  Type: BaseDataVariableType
+  DataType: Duration
+  Value: "0:00:01:00.0000000"
+- Name: TiempoVentanaTC2
+  Type: BaseDataVariableType
+  DataType: Duration
+  Value: "0:00:01:00.0000000"
+- Name: TiempoVentanaHistoE1
+  Type: BaseDataVariableType
+  DataType: Duration
+  Value: "0:00:01:00.0000000"
+- Name: TiempoVentanaHistoE2
+  Type: BaseDataVariableType
+  DataType: Duration
+  Value: "0:00:01:00.0000000"
+- Name: TiempoVentanaHistoE3
+  Type: BaseDataVariableType
+  DataType: Duration
+  Value: "0:00:01:00.0000000"
+- Name: TiempoVentanaHistoE4
+  Type: BaseDataVariableType
+  DataType: Duration
+  Value: "0:00:01:00.0000000"
+- Name: TiempoVentanaHistoTC1
+  Type: BaseDataVariableType
+  DataType: Duration
+  Value: "0:00:01:00.0000000"
+- Name: TiempoVentanaHistoTC2
+  Type: BaseDataVariableType
+  DataType: Duration
+  Value: "0:00:01:00.0000000"
